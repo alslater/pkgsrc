@@ -1,0 +1,6 @@
+XML parser library from the GNOME project.
+
+This is a runtime-only compatibility package providing the libxml2 2.13.x
+shared library (libxml2.so.2) for binaries linked against older libxml2
+releases.  It installs no headers, tools or development symlink, so it can
+be installed alongside textproc/libxml2 (2.14+, libxml2.so.16).
