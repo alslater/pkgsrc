@@ -1,4 +1,5 @@
-@comment $NetBSD: PLIST,v 1.12 2025/04/12 09:50:45 adam Exp $
+@comment $NetBSD: PLIST,v 1.14 2026/07/10 09:42:35 adam Exp $
+bin/cffi-gen-src-${PYVERSSUFFIX}
 ${PYSITELIB}/${WHEEL_INFODIR}/METADATA
 ${PYSITELIB}/${WHEEL_INFODIR}/RECORD
 ${PYSITELIB}/${WHEEL_INFODIR}/WHEEL
@@ -10,6 +11,9 @@ ${PYSITELIB}/cffi/__init__.py
 ${PYSITELIB}/cffi/__init__.pyc
 ${PYSITELIB}/cffi/__init__.pyo
 ${PYSITELIB}/cffi/_cffi_errors.h
+${PYSITELIB}/cffi/_cffi_gen_src.py
+${PYSITELIB}/cffi/_cffi_gen_src.pyc
+${PYSITELIB}/cffi/_cffi_gen_src.pyo
 ${PYSITELIB}/cffi/_cffi_include.h
 ${PYSITELIB}/cffi/_embedding.h
 ${PYSITELIB}/cffi/_imp_emulation.py
@@ -39,6 +43,9 @@ ${PYSITELIB}/cffi/error.pyo
 ${PYSITELIB}/cffi/ffiplatform.py
 ${PYSITELIB}/cffi/ffiplatform.pyc
 ${PYSITELIB}/cffi/ffiplatform.pyo
+${PYSITELIB}/cffi/gen_src.py
+${PYSITELIB}/cffi/gen_src.pyc
+${PYSITELIB}/cffi/gen_src.pyo
 ${PYSITELIB}/cffi/lock.py
 ${PYSITELIB}/cffi/lock.pyc
 ${PYSITELIB}/cffi/lock.pyo

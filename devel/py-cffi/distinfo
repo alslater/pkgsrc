@@ -1,9 +1,9 @@
-$NetBSD: distinfo,v 1.51 2024/09/06 13:48:57 adam Exp $
+$NetBSD: distinfo,v 1.54 2026/08/04 20:16:06 adam Exp $
 
-SHA1 (cffi-1.17.1.tar.gz) = 6d35167bdc98f71dd0d0434b729efea62d548e22
-RMD160 (cffi-1.17.1.tar.gz) = 669ea8ad79af0b25f44130dc0d7bf04b131e9d3e
-SHA512 (cffi-1.17.1.tar.gz) = 907129891d56351ca5cb885aae62334ad432321826d6eddfaa32195b4c7b7689a80333e6d14d0aab479a646aba148b9852c0815b80344dfffa4f183a5e74372c
-Size (cffi-1.17.1.tar.gz) = 516621 bytes
-SHA1 (patch-setup.py) = 5d31edc3a7787f04f4e4f18fc4deb25daf338401
+SHA1 (cffi-2.1.1.tar.gz) = 93ebae852d371f82c01cf07864478dffb2ad863e
+RMD160 (cffi-2.1.1.tar.gz) = 26e614e4d2ef94f981e625c5357e36d38c8f8653
+SHA512 (cffi-2.1.1.tar.gz) = 60299646ae72e54155a3ca220f00a2b2fee079276a01ff13e30fb6af0d19b07fb4ae539af55e4704ce2081d34c4a3079ef43c0dcb2fe854f835f8441b348f7c5
+Size (cffi-2.1.1.tar.gz) = 530807 bytes
+SHA1 (patch-setup.py) = 7e7029d93791d8e8c9cdbb0d04c31f30d5658d1d
 SHA1 (patch-testing_cffi0_test__verify.py) = 91e903aa6aa89f997aba1578cb9452e6ac160f50
 SHA1 (patch-testing_cffi1_test__verify1.py) = 72d564ff8422bc1c8ed8b7058fb95ca669b69529
