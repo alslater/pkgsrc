@@ -5,6 +5,7 @@ RMD160 (Python-3.15.2.tar.xz) = 06a711af1680f276ae1989ed3fcf1756fd46831f
 SHA512 (Python-3.15.2.tar.xz) = ee1040e04ad163ece3493a698d49c4e899be2ed4360e0409734f4bfbb67afe9e583a69aec4fd1534834eea71f3e601545d22f2be87220b8ba6ca2d8355c2f321
 Size (Python-3.15.2.tar.xz) = 27960396 bytes
 SHA1 (patch-Include_pymacro.h) = ed2b4bb36fd7882b7b6b900513e2acff30f76b41
+SHA1 (patch-Include_pymath.h) = 46c61b4a5cda09c61831e4fc42e3944b35507d4d
 SHA1 (patch-Lib___pyrepl_terminfo.py) = 905a1b281afa0a97302db22b55a9d6b7880c73ad
 SHA1 (patch-Lib_ctypes_util.py) = 671f4fcccb738ec96c4ba8ad62b66ea016172651
 SHA1 (patch-Lib_sysconfig_____init____.py) = 76a35b78b098978209f9bcc0e5357d439f281c6b
