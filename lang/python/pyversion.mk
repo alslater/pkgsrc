@@ -11,7 +11,7 @@
 # PYTHON_VERSION_DEFAULT
 #	The preferred Python version to use.
 #
-#	Possible values: 27 311 312 313
+#	Possible values: 27 312 313 315
 #	Default: 312
 #
 # === Infrastructure variables ===
@@ -30,13 +30,13 @@
 #	order of the entries matters, since earlier entries are
 #	preferred over later ones.
 #
-#	Possible values: 313 312 311 27
-#	Default: 313 312 311
+#	Possible values: 315 313 312 27
+#	Default: 313 312 315 27
 #
 # PYTHON_VERSIONS_INCOMPATIBLE
 #	The Python versions that are NOT acceptable for the package.
 #
-#	Possible values: 27 39 310 311 312 313
+#	Possible values: 27 39 310 311 312 313 315
 #	Default: (empty)
 #
 # PYTHON_FOR_BUILD_ONLY
@@ -61,7 +61,7 @@
 #	Version of python that will be used in this build, as
 #	a three-digit number of major_version * 100 + minor_version.
 #
-#	Examples: 207, 309, 310, 311, 312, 313
+#	Examples: 207, 309, 310, 311, 312, 313, 315
 #
 # PYPKGPREFIX
 #	The prefix to use in PKGNAME for extensions which are meant
@@ -103,7 +103,7 @@ BUILD_DEFS+=		PYTHON_VERSION_DEFAULT
 BUILD_DEFS_EFFECTS+=	PYPACKAGE
 
 PYTHON_VERSION_DEFAULT?=		312
-PYTHON_VERSIONS_ACCEPTED?=		312 27
+PYTHON_VERSIONS_ACCEPTED?=		313 312 315 27
 #.if defined(PYTHON_27_ACCEPTED)
 #PYTHON_VERSIONS_ACCEPTED+=		27
 #.endif
@@ -180,6 +180,14 @@ BUILDLINK_API_DEPENDS.${PYPACKAGE}?=	${PYPACKAGE}>=${PYVERSSUFFIX}
 PYPKGSRCDIR=				../../lang/${PYPACKAGE}
 PYDEPENDENCY=				${BUILDLINK_API_DEPENDS.${PYPACKAGE}:=:${PYPKGSRCDIR}}
 PYPKGPREFIX=				py${_PYTHON_VERSION}
+# https://docs.python.org/3/c-api/stable.html
+.if ${PYTHON_VERSION} < 315
+PYSTABLEABI=				abi3
+.else
+PYSTABLEABI=				abi3t
+.endif
+PLIST_SUBST+=				PYSTABLEABI=${PYSTABLEABI}
+PRINT_PLIST_AWK+=			/${PYSTABLEABI}.so$$/ { sub(/${PYSTABLEABI}/, "$${PYSTABLEABI}") }
 .endif
 .if !empty(_PYTHON_VERSION:M3*)
 PLIST.py3x=				yes
@@ -204,6 +212,12 @@ BUILDLINK_DEPMETHOD.python?=	build
 BUILDLINK_DEPMETHOD.python?=	full
 .    endif
 .    include "${PYPKGSRCDIR}/buildlink3.mk"
+.    if ${PYTHON_VERSION} >= 315
+.      if !empty(PKG_BUILD_OPTIONS.${PYPACKAGE}:Mpyfreethreading)
+PYINC=		include/python${PYVERSSUFFIX}t
+PYLIB=		lib/python${PYVERSSUFFIX}t
+.      endif
+.    endif
 .    if ${USE_CROSS_COMPILE:tl} == "yes"
 TOOL_DEPENDS+=			${PYDEPENDENCY}
 MAKE_ENV+=			PYTHONPATH=${WRKDIR:Q}/.pysite:${_CROSS_DESTDIR:Q}${LOCALBASE:Q}/${PYLIB:Q}
@@ -241,8 +255,8 @@ PY_COMPILE_ALL= \
 PY_COMPILE_O_ALL= \
 	${TOOL_PYTHONBIN} -O ${PREFIX}/lib/python${PYVERSSUFFIX}/compileall.py -q
 
-PYINC=		include/python${PYVERSSUFFIX}
-PYLIB=		lib/python${PYVERSSUFFIX}
+PYINC?=		include/python${PYVERSSUFFIX}
+PYLIB?=		lib/python${PYVERSSUFFIX}
 PYSITELIB=	${PYLIB}/site-packages
 
 # Expect paths directly under PREFIX, but allow for ${PLIST.*} prefix(es)

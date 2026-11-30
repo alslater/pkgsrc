@@ -1,0 +1,4 @@
+bin/idle @PREFIX@/bin/idle@PY_VER_SUFFIX@
+bin/pydoc @PREFIX@/bin/pydoc@PY_VER_SUFFIX@
+bin/python @PREFIX@/bin/python@PY_VER_SUFFIX@
+bin/python3 @PREFIX@/bin/python@PY_VER_SUFFIX@
