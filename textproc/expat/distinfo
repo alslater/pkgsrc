@@ -1,6 +1,6 @@
 $NetBSD: distinfo,v 1.33 2019/09/15 13:13:47 nia Exp $
 
-SHA1 (expat-2.8.5.tar.gz) = 6736c230f8e8f19f98eca8ca07c7dc8dfbbacbeb
-RMD160 (expat-2.8.5.tar.gz) = 50ed584452029ad0632f813b1efc650930ae7b49
-SHA512 (expat-2.8.5.tar.gz) = 9ebd87922feaa609ca223d5b1083ec7d905826cdec1aa51a016177abe87cdfe1b5ab27f6872c929817898a2bd00867685c8dea43720d2b457056cb96555ca577
-Size (expat-2.8.5.tar.gz) = 838183 bytes
+SHA1 (expat-2.10.0.tar.gz) = ee6ba9fb05c272e3499bc09234f771abef6ef18c
+RMD160 (expat-2.10.0.tar.gz) = 73fa2d3a061188132f63951fafe9689c2d149780
+SHA512 (expat-2.10.0.tar.gz) = 34c97db9c885371c0d2e7b7f2d99ff8bf700f50927d1029335e6c6f2b71d990f30aab80b178def683a5d5901d0c2ef49ea9156414f918f0f8c5c904f2cb0bdc1
+Size (expat-2.10.0.tar.gz) = 860532 bytes

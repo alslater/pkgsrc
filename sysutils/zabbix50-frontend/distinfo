@@ -1,6 +1,6 @@
 $NetBSD: distinfo,v 1.6 2021/11/13 20:41:09 otis Exp $
 
-SHA1 (zabbix-7.0.30.tar.gz) = 15a21792a0f1e493bec00eb41452b65f04347ce5
-RMD160 (zabbix-7.0.30.tar.gz) = d5791e32322acc5a8faa22333808fba2fed91ff5
-SHA512 (zabbix-7.0.30.tar.gz) = 772b450225375b634e3da789bb252d52306b8262c53e91a10318eafd434dc6a487c9fbfd7d176fed7c598e45ca6f55bb9fa8911f6d6e23867fbfcc1b59612923
-Size (zabbix-7.0.30.tar.gz) = 47492748 bytes
+SHA1 (zabbix-7.0.32.tar.gz) = aa9344b312a0a36bf600108f1041881a7e54329f
+RMD160 (zabbix-7.0.32.tar.gz) = bdd12ab046f60c20f23c1305e51a94ea005a7a04
+SHA512 (zabbix-7.0.32.tar.gz) = 5ec68b055b734b0d22a69246310787eaff2a5235cf9899e7930f78ea878c752a100e8beae43daff73ac42c7fdd28f672434f46d7e169e5e2c1fcff438e498bc1
+Size (zabbix-7.0.32.tar.gz) = 47633894 bytes

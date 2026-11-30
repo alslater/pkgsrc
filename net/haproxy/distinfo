@@ -1,9 +1,9 @@
 $NetBSD: distinfo,v 1.94 2022/09/26 09:52:14 adam Exp $
 
-SHA1 (haproxy-2.8.30.tar.gz) = c9fea69a0552bb834a23e25d34f30ed92f9f6668
-RMD160 (haproxy-2.8.30.tar.gz) = 097f45e62772a2e2b2a1f2cb4f20b53eef0b390e
-SHA512 (haproxy-2.8.30.tar.gz) = 29474ccb24f5dfd0b9a2d7951f7b091d0653c6295f360b1412646546fa87b1ebc388c491646f79e1b7f8eecf742c9c51a7abfd3866d419965723d18174d81cb2
-Size (haproxy-2.8.30.tar.gz) = 4473248 bytes
+SHA1 (haproxy-2.8.31.tar.gz) = 3d9ad46731bb5112e0a6107a137e6d195e9c7d1e
+RMD160 (haproxy-2.8.31.tar.gz) = 71f5d4ba964d03b293ef6b1321e3269029ae203e
+SHA512 (haproxy-2.8.31.tar.gz) = 029737ae5518594469fd7a99855f937b43282c62e84e7486f06cbd25ec3d922166c540dd1b3aebd3e78a0ac2b3d98f28170a3f31e3ac8d8c385b120de31ad627
+Size (haproxy-2.8.31.tar.gz) = 4477713 bytes
 SHA1 (patch-Makefile) = 36c0e5d46b30d7b28fdb4b3fdbb4fe052fa8d850
 SHA1 (patch-include_haproxy_proxy-t.h) = 5560f5f50e66cf122fe8464f74541f226e127e8d
 SHA1 (patch-include_haproxy_queue-t.h) = bf2ea918a6d8ec3d3fb2f88b7b9303a695381d96

@@ -1,6 +1,6 @@
 # $NetBSD: Makefile,v 1.9 2025/04/22 13:11:57 wiz Exp $
 
-DISTNAME=	brotli-1.2.0
+DISTNAME=	brotli-1.2.1
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME:tl}
 #PKGREVISION=	1
 CATEGORIES=	archivers python

@@ -1,9 +1,9 @@
 $NetBSD: distinfo,v 1.11 2022/08/04 15:22:08 taca Exp $
 
-SHA1 (php-8.4.27.tar.xz) = 80ee7824846300c6ec172c79047eb7626660217c
-RMD160 (php-8.4.27.tar.xz) = 5f51dc00639426772f60be5d03d17108e68972d9
-SHA512 (php-8.4.27.tar.xz) = 61b5bde7634e083820c383f2f5f249a1c3f685d589b68f8a02bd6032c4ab04297abcbf0f51d3465794e47f878a57f531ac3d6c084dd8f87124d3d31578e180b0
-Size (php-8.4.27.tar.xz) = 13862944 bytes
+SHA1 (php-8.4.28.tar.xz) = 262effba1a53b6322537ec28cbfc7c4577bfd191
+RMD160 (php-8.4.28.tar.xz) = 8cbd26dea1fdcb43d9e2507b81708cf154a895a8
+SHA512 (php-8.4.28.tar.xz) = e599bdfa9af7a6d5abecb8d40c04be6412816f77c6cd7eb84317c0e3590b893b37de83c33c401559ca62ba4d4a536010918233b2c9f9be8bc14b7cfbf8a30600
+Size (php-8.4.28.tar.xz) = 13911008 bytes
 SHA1 (patch-build_php.m4) = bb72e38ab391ad587962940ba85e8d4de8633dca
 SHA1 (patch-configure.ac) = 2bdd1d2b1def552032dba5fbeb6140922b72c880
 SHA1 (patch-ext_phar_Makefile.frag) = 53ea5c58b0bc27d236118d5750a74b1cba43e5dd

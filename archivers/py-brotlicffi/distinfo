@@ -1,6 +1,6 @@
 $NetBSD: distinfo,v 1.2 2023/09/27 15:30:38 adam Exp $
 
-SHA1 (brotlicffi-1.1.0.0.tar.gz) = e73c681c6e997550f917ea0216475574fb5d3e22
-RMD160 (brotlicffi-1.1.0.0.tar.gz) = 9e52055c09a1e3c77098e78d463ac92722806d37
-SHA512 (brotlicffi-1.1.0.0.tar.gz) = b9eb2ce00e5ca4fed3b57476bda9029f14f0bca49dcf7152d5f88ebc22d167007fcb97b24630ee2ad04789141619a7aea54f7d130e84333bd655b567b14175d3
-Size (brotlicffi-1.1.0.0.tar.gz) = 465192 bytes
+SHA1 (brotlicffi-1.2.1.0.tar.gz) = 191bb2ef360da1bccbc68a47d4e667298ef3b2d2
+RMD160 (brotlicffi-1.2.1.0.tar.gz) = aac6f8e95c10fd52470530b5744a56b323289758
+SHA512 (brotlicffi-1.2.1.0.tar.gz) = f4823046ad0f63fca596122524892c4cdd82ef55d56ca032f36f5c17f9469245efc930d6a985b9c42e7a9f3930eeab9e4c48f8be52301fc3f43e232fd88a2a4f
+Size (brotlicffi-1.2.1.0.tar.gz) = 479661 bytes

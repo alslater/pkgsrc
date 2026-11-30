@@ -1,4 +1,4 @@
-@comment $NetBSD: PLIST,v 1.27 2021/03/09 03:44:23 ryoon Exp $
+@comment $NetBSD$
 bin/certutil
 bin/cmsutil
 bin/crlutil
@@ -29,13 +29,9 @@ include/nss/cert.h
 include/nss/certdb.h
 include/nss/certt.h
 include/nss/ciferfam.h
-include/nss/cmmf.h
-include/nss/cmmft.h
 include/nss/cms.h
 include/nss/cmsreclist.h
 include/nss/cmst.h
-include/nss/crmf.h
-include/nss/crmft.h
 include/nss/cryptohi.h
 include/nss/cryptoht.h
 include/nss/eccutil.h
@@ -48,8 +44,10 @@ include/nss/key.h
 include/nss/keyhi.h
 include/nss/keyt.h
 include/nss/keythi.h
+include/nss/kyber.h
 include/nss/lowkeyi.h
 include/nss/lowkeyti.h
+include/nss/ml_dsat.h
 include/nss/nss.h
 include/nss/nssb64.h
 include/nss/nssb64t.h
@@ -65,6 +63,7 @@ include/nss/nssckfwt.h
 include/nss/nssckg.h
 include/nss/nssckmdt.h
 include/nss/nssckt.h
+include/nss/nsshash.h
 include/nss/nssilckt.h
 include/nss/nssilock.h
 include/nss/nsslocks.h
@@ -124,7 +123,6 @@ include/nss/utilmodt.h
 include/nss/utilpars.h
 include/nss/utilparst.h
 include/nss/utilrename.h
-lib/nss/libcrmf.a
 lib/nss/libfreebl3.so
 lib/nss/libnss3.so
 lib/nss/libnssckbi-testlib.so

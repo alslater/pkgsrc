@@ -1,6 +1,7 @@
 $NetBSD: distinfo,v 1.69 2022/09/12 13:12:44 wiz Exp $
 
-BLAKE2s (nspr-4.35.tar.gz) = c6c0e92a5198ff08e84ff1342b0ca2106e77062ca3109704f17d7d9c34084dbe
+SHA1 (nspr-4.35.tar.gz) = 71267859a581d61fea8d7d36c25f716750271cac
+RMD160 (nspr-4.35.tar.gz) = 4dee99094cf48c3247bd3cc34f9c9de745460bfc
 SHA512 (nspr-4.35.tar.gz) = 502815833116e25f79ddf71d1526484908aa92fbc55f8a892729cb404a4daafcc0470a89854cd080d2d20299fdb7d9662507c5362c7ae661cbacf308ac56ef7f
 Size (nspr-4.35.tar.gz) = 1096974 bytes
 SHA1 (patch-ab) = 008f5b84994ad20e3b1a0de1e0f7a028932d03d2

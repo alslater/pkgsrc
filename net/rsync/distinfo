@@ -1,7 +1,7 @@
 $NetBSD: distinfo,v 1.44 2015/12/23 19:53:24 ryoon Exp $
 
-SHA1 (rsync-3.4.1.tar.gz) = 19a6173f6242275478fc35804e87616ff82b5cff
-RMD160 (rsync-3.4.1.tar.gz) = b0f3e9ba2bb2c370a7c08587856e43e163f08d5e
-SHA512 (rsync-3.4.1.tar.gz) = a3ecde4843ddb795308dca88581b868ac0221eb6f88a1477d7a9a2ecb4e4686042966bdddbab40866f90a4715d3104daa7b83222ddf0f3387b796a86bde8e5c2
-Size (rsync-3.4.1.tar.gz) = 1172739 bytes
-SHA1 (patch-Makefile.in) = 34c3cc57846e451a0adbd19fcb19ae682b7e1ae3
+SHA1 (rsync-3.5.2.tar.gz) = 1dfc1886b1b1a7145f6ffc7aba0d231fed9b90b0
+RMD160 (rsync-3.5.2.tar.gz) = bdc739f6b0c5be2da99dd6ec0fb22b6f1cf66055
+SHA512 (rsync-3.5.2.tar.gz) = 751bf76d759d101d2b3a8f800d7512df1973753e0438885e75d4bdbda842e9f2cf265616aaebd48a1a6740903444b29338e54c66c793c3f2c080eb08802f8c14
+Size (rsync-3.5.2.tar.gz) = 1977884 bytes
+SHA1 (patch-Makefile.in) = feefaaabce4ff9c88631756faca2b88db6aa8dd5

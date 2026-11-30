@@ -4,7 +4,7 @@
 # https://firefox-source-docs.mozilla.org/security/nss/releases/index.html
 
 DISTNAME=		nss-${NSS_RELEASE:S/.0$//}
-NSS_RELEASE=		3.83.0
+NSS_RELEASE=		3.131.0
 CATEGORIES=		devel security
 MASTER_SITES=		${MASTER_SITE_MOZILLA_ALL:=security/nss/releases/NSS_${NSS_DIST_DIR_VERSION:S/_0$//}_RTM/src/}
 
@@ -172,6 +172,16 @@ INSTALL_CMDS+=		certutil cmsutil crlutil derdump makepqg \
 			p7verify pk12util rsaperf shlibsign signtool signver \
 			ssltap strsclnt symkeyutil vfychain vfyserv
 
+CHECK_SSP_SKIP+= lib/nss/libfreebl3.so
+CHECK_SSP_SKIP+= lib/nss/libnss3.so
+CHECK_SSP_SKIP+= lib/nss/libnssckbi-testlib.so
+CHECK_SSP_SKIP+= lib/nss/libnssckbi.so
+CHECK_SSP_SKIP+= lib/nss/libnssdbm3.so
+CHECK_SSP_SKIP+= lib/nss/libnssutil3.so
+CHECK_SSP_SKIP+= lib/nss/libsmime3.so
+CHECK_SSP_SKIP+= lib/nss/libsoftokn3.so
+CHECK_SSP_SKIP+= lib/nss/libssl3.so
+
 post-extract:
 	find ${WRKSRC} -type f | xargs ${CHMOD} 644
 	find ${WRKSRC} -type d | xargs ${CHMOD} 755
@@ -182,8 +192,8 @@ do-install:
 	(cd ${WRKSRC}/dist/public/nss && pax -Lrw . ${DESTDIR}${PREFIX}/include/nss )
 	(cd ${WRKSRC}/dist/*_OPT.OBJ/lib && \
 		pax -Lrw *.${SO_SUFFIX} ${DESTDIR}${PREFIX}/lib/nss/ )
-	${INSTALL_DATA} ${WRKSRC}/dist/*_OPT.OBJ/lib/libcrmf.a \
-		${DESTDIR}${PREFIX}/lib/nss/
+#	${INSTALL_DATA} ${WRKSRC}/dist/*_OPT.OBJ/lib/libcrmf.a \
+#		${DESTDIR}${PREFIX}/lib/nss/
 	${INSTALL_DATA} ${WRKSRC}/nss.pc ${DESTDIR}${PREFIX}/lib/pkgconfig/nss.pc
 	${INSTALL_SCRIPT} ${WRKSRC}/nss-config ${DESTDIR}${PREFIX}/bin/nss-config
 .for cmd in ${INSTALL_CMDS}

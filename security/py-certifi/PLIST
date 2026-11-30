@@ -15,3 +15,9 @@ ${PYSITELIB}/certifi/core.pyc
 ${PYSITELIB}/certifi/cacert.pem
 ${PYSITELIB}/certifi/core.py
 ${PYSITELIB}/certifi/py.typed
+${PYSITELIB}/certifi/tests/__init__.py
+${PYSITELIB}/certifi/tests/__init__.pyo
+${PYSITELIB}/certifi/tests/__init__.pyc
+${PYSITELIB}/certifi/tests/test_certify.pyo
+${PYSITELIB}/certifi/tests/test_certify.pyc
+${PYSITELIB}/certifi/tests/test_certify.py

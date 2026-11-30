@@ -1,9 +1,9 @@
 $NetBSD: distinfo,v 1.15 2025/06/04 14:14:53 adam Exp $
 
-SHA1 (Python-3.12.14.tar.xz) = 3b3ddf03a7265334f6ed69b4e7a6d77186416135
-RMD160 (Python-3.12.14.tar.xz) = ff293f27596019bc5c7d4719eb4cd996aacbc8d7
-SHA512 (Python-3.12.14.tar.xz) = 9007399ffdd3a493c91a98cd7a6cb93acfb8de80f3be2f5480cda36f134d49b5043a60bc6b5c62ed18cc6a2e4e3c81cb7556ac5f337e2cd58ff3449a8099ed22
-Size (Python-3.12.14.tar.xz) = 20820300 bytes
+SHA1 (Python-3.12.16.tar.xz) = ebda7010e59dcdd245729a573d0a44bb8c7ca06e
+RMD160 (Python-3.12.16.tar.xz) = b1372e332929710eec03ff7e7457ce7c79e4f582
+SHA512 (Python-3.12.16.tar.xz) = adc13563d138248e5049e3d71f6497ff645e5fb3713fc14146fef8809608f447c7d205a6fa468434239504e56b9f826554e1a02c31c9e123e65b17030a7c2afc
+Size (Python-3.12.16.tar.xz) = 20839652 bytes
 SHA1 (patch-Lib_ctypes_util.py) = 3dec1b6b7a36e46cbfa0dfcd71c5e7fac9f60764
 SHA1 (patch-Lib_lib2to3_pgen2_driver.py) = 593c4e93c5653ab400f0a98b91db92630c0a7390
 SHA1 (patch-Lib_sysconfig.py) = bc6d91bf8f7121456b26ea7f080f588c96f2596f

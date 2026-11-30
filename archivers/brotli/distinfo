@@ -1,6 +1,6 @@
 $NetBSD: distinfo,v 1.7 2019/04/19 17:56:52 adam Exp $
 
-SHA1 (brotli-1.2.0.tar.gz) = fb74102a641ecce8ebcb13d2a992975a9f165de5
-RMD160 (brotli-1.2.0.tar.gz) = 949e0c56045b760b854714f45b0912936a9be53a
-SHA512 (brotli-1.2.0.tar.gz) = f94542afd2ecd96cc41fd21a805a3da314281ae558c10650f3e6d9ca732b8425bba8fde312823f0a564c7de3993bdaab5b43378edab65ebb798cefb6fd702256
-Size (brotli-1.2.0.tar.gz) = 646315 bytes
+SHA1 (brotli-1.2.1.tar.gz) = b874ab0e69d1835455761147aacad2c117c9fe1a
+RMD160 (brotli-1.2.1.tar.gz) = 7bb33fe906875629d795c0f2420706a481b89672
+SHA512 (brotli-1.2.1.tar.gz) = 460591287d428c8b5a8a2766b5b424d14501fcda12c7118b8f3cc4bfae44b90ac75ca156557f07b6e22542612724d904533e5f70019be07dbbb604c46f03ab69
+Size (brotli-1.2.1.tar.gz) = 646598 bytes

@@ -1,8 +1,8 @@
 # $NetBSD: Makefile,v 1.3 2025/04/22 13:13:26 wiz Exp $
 
-DISTNAME=	brotlicffi-1.1.0.0
+DISTNAME=	brotlicffi-1.2.1.0
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
-PKGREVISION=	1
+#PKGREVISION=	1
 CATEGORIES=	archivers python
 MASTER_SITES=	${MASTER_SITE_PYPI:=b/brotlicffi/}
 
