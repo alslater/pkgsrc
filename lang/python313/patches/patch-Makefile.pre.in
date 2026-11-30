@@ -5,36 +5,18 @@ Do not build/install libpython3.so.
 Simplify _sysconfigdata to include only platform name.
 Swap targets libinstall and libainstall, to byte-compile python-config.py.
 
---- Makefile.pre.in.orig	2025-04-08 13:54:08.000000000 +0000
+--- Makefile.pre.in.orig	2026-11-30 00:00:00.000000000 +0000
 +++ Makefile.pre.in
-@@ -270,7 +270,7 @@ DIST=		$(DISTFILES) $(DISTDIRS)
- LIBRARY=	@LIBRARY@
+@@ -271,7 +271,7 @@
  LDLIBRARY=      @LDLIBRARY@
  BLDLIBRARY=     @BLDLIBRARY@
+ MODULE_LDFLAGS_SHARED=$(if $(LIBPYTHON),$(BLDLIBRARY))
 -PY3LIBRARY=     @PY3LIBRARY@
 +PY3LIBRARY=
  DLLLIBRARY=	@DLLLIBRARY@
  LDLIBRARYDIR=   @LDLIBRARYDIR@
  INSTSONAME=	@INSTSONAME@
-@@ -1998,7 +1998,7 @@ Python/frozen.o: $(FROZEN_FILES_OUT)
- # an include guard, so we can't use a pipeline to transform its output.
- Include/pydtrace_probes.h: $(srcdir)/Include/pydtrace.d
- 	$(MKDIR_P) Include
--	CC="$(CC)" CFLAGS="$(CFLAGS)" $(DTRACE) $(DFLAGS) -o $@ -h -s $<
-+	CC="$(CC)" CFLAGS="$(CFLAGS)" $(DTRACE) $(DFLAGS) -o $@ -h -s $(srcdir)/Include/pydtrace.d
- 	: sed in-place edit with POSIX-only tools
- 	sed 's/PYTHON_/PyDTrace_/' $@ > $@.tmp
- 	mv $@.tmp $@
-@@ -2008,7 +2008,7 @@ Python/gc.o: $(srcdir)/Include/pydtrace.
- Python/import.o: $(srcdir)/Include/pydtrace.h
- 
- Python/pydtrace.o: $(srcdir)/Include/pydtrace.d $(DTRACE_DEPS)
--	CC="$(CC)" CFLAGS="$(CFLAGS)" $(DTRACE) $(DFLAGS) -o $@ -G -s $< $(DTRACE_DEPS)
-+	CC="$(CC)" CFLAGS="$(CFLAGS)" $(DTRACE) $(DFLAGS) -o $@ -G -s $(srcdir)/Include/pydtrace.d $(DTRACE_DEPS)
- 
- Objects/typeobject.o: Objects/typeslots.inc
- 
-@@ -2148,7 +2148,7 @@ altinstall: commoninstall
+@@ -2165,7 +2165,7 @@
  
  .PHONY: commoninstall
  commoninstall:  check-clean-src @FRAMEWORKALTINSTALLFIRST@ \
@@ -43,7 +25,7 @@ Swap targets libinstall and libainstall, to byte-compile python-config.py.
  		sharedinstall altmaninstall @FRAMEWORKALTINSTALLLAST@
  
  # Install shared libraries enabled by Setup
-@@ -2211,7 +2211,8 @@ altbininstall: $(BUILDPYTHON) @FRAMEWORK
+@@ -2228,7 +2228,8 @@
  			if test -n "$(PY3LIBRARY)"; then \
  				$(INSTALL_SHARED) $(PY3LIBRARY) $(DESTDIR)$(LIBDIR)/$(PY3LIBRARY); \
  			fi; \
@@ -53,7 +35,7 @@ Swap targets libinstall and libainstall, to byte-compile python-config.py.
  		fi; \
  	fi
  	if test "x$(LIPO_32BIT_FLAGS)" != "x" ; then \
-@@ -2552,7 +2553,7 @@ libinstall:	all $(srcdir)/Modules/xxmodu
+@@ -2569,7 +2570,7 @@
  			esac; \
  		done; \
  	done
@@ -62,7 +44,7 @@ Swap targets libinstall and libainstall, to byte-compile python-config.py.
  		$(DESTDIR)$(LIBDEST); \
  	$(INSTALL_DATA) $(srcdir)/LICENSE $(DESTDIR)$(LIBDEST)/LICENSE.txt
  	@ # If app store compliance has been configured, apply the patch to the
-@@ -2566,12 +2567,12 @@ libinstall:	all $(srcdir)/Modules/xxmodu
+@@ -2583,12 +2584,12 @@
  	@ # Build PYC files for the 3 optimization levels (0, 1, 2)
  	-PYTHONPATH=$(DESTDIR)$(LIBDEST) $(RUNSHARED) \
  		$(PYTHON_FOR_BUILD) -Wi $(DESTDIR)$(LIBDEST)/compileall.py \

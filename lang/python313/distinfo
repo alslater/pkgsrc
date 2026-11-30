@@ -1,13 +1,13 @@
 $NetBSD: distinfo,v 1.9 2025/06/12 11:06:14 adam Exp $
 
-SHA1 (Python-3.13.14.tar.xz) = 2c448ef334b33b3a2db9bbc70b9b51b312e1cc32
-RMD160 (Python-3.13.14.tar.xz) = 755c70c2d4fd8cd2279f91b16695ae748491ef86
-SHA512 (Python-3.13.14.tar.xz) = 0790da65f8ce88a13b06d3b287ace5a1f36b0a8f630a3af00fbbdf93b6ef0944dea05173a20c9e1336d280ef9a97ae2b95a44a4b487a7bbb71fda53b6331c0eb
-Size (Python-3.13.14.tar.xz) = 23021880 bytes
+SHA1 (Python-3.13.18.tar.xz) = a1b6893ae86049fe445cbc3e241fdbf11963d9f2
+RMD160 (Python-3.13.18.tar.xz) = bf5ed72eaab43cf44824dc0209abc7ecbaf00eaa
+SHA512 (Python-3.13.18.tar.xz) = ef5cd2e1f31411cddb0f1ee8fe64cdcd94b6a3ab260d42e57182859d45345f447b0c0b0be0cd3302fad653e919af39881cd8368e0cb7932df6d90999b5335953
+Size (Python-3.13.18.tar.xz) = 23243936 bytes
 SHA1 (patch-Include_pymacro.h) = 7611315fefc305a48b4965f2f2b9bee53ae3d987
 SHA1 (patch-Lib_ctypes_util.py) = 3dec1b6b7a36e46cbfa0dfcd71c5e7fac9f60764
 SHA1 (patch-Lib_sysconfig_____init____.py) = 6c151d3dca0367cbb38c1175b9dba894509cf1a4
-SHA1 (patch-Makefile.pre.in) = 633270c45c13b9ebbed9c783429a7b603847c63a
+SHA1 (patch-Makefile.pre.in) = 283559271a57182f98854d3a9165df778b0988ee
 SHA1 (patch-Modules_faulthandler.c) = ca59c378d25bfc0769a7f5da887369d8c913e70c
 SHA1 (patch-Modules_readline.c) = 232f6ac43b5a0e87c915f13117bae91ef069a6c1
 SHA1 (patch-Modules_socketmodule.c) = 9d88a801af6e2cbd36b9935a46c8a86727222d56
