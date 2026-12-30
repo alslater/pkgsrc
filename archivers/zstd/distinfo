@@ -1,11 +1,11 @@
 $NetBSD: distinfo,v 1.33 2022/01/23 22:04:33 wiz Exp $
 
-SHA1 (zstd-1.5.7.tar.gz) = 06b861746bfd5f4351c26bbe59e7a35841fe8471
-RMD160 (zstd-1.5.7.tar.gz) = f2c3cae0c30dba96f59f5f19523c1d85961b27f6
-SHA512 (zstd-1.5.7.tar.gz) = 26e441267305f6e58080460f96ab98645219a90d290a533410b1b0b1d2f870721c95f8384e342ee647c5e968385a5b7e30c2d04340c37f59b3e6d86762c3260c
-Size (zstd-1.5.7.tar.gz) = 2451884 bytes
-SHA1 (patch-Makefile) = 191425fc04c43161710c3bb03f34047e2827b327
-SHA1 (patch-lib_Makefile) = 22ce3c9d44e230777075de29cc9f6d2cf110e027
-SHA1 (patch-lib_decompress_huf__decompress__amd64.S) = 199d101b3ff03248c24aac662f7948820bf8e2b8
+SHA1 (zstd-1.6.0.tar.gz) = e9b18644863c816c43a358bbaf9d4cc096f2e903
+RMD160 (zstd-1.6.0.tar.gz) = d77811d5323674905a49ba17035294448d1b99f8
+SHA512 (zstd-1.6.0.tar.gz) = da2c039eae103c6c4d1be89601af5a097b46d1598d4b749fe10903b78c5eb797c820869eaa2ef4f4694e70d5f01a44621cd2a0a12050ef69b3e0e4b7e3fcc309
+Size (zstd-1.6.0.tar.gz) = 2583537 bytes
+SHA1 (patch-Makefile) = f3a8004d1fc3a6e156ef19ca88f2030b4149c78a
+SHA1 (patch-lib_Makefile) = e6df44cb241765d45c8e88f9a643de1049041e8a
+SHA1 (patch-lib_decompress_huf__decompress__amd64.S) = 7cc4feff02b4e556d364ba98df1cf7057b6dd136
 SHA1 (patch-tests_Makefile) = b4aa7bd0bf1b3e7df231a32dadc6cce4ab78ac9e
 SHA1 (patch-zlibWrapper_examples_minigzip.c) = 4ed0cb648bdd6efa61b3f66ba6eb1ea74b7767ec

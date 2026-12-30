@@ -1,9 +1,8 @@
 $NetBSD: distinfo,v 1.9 2016/12/07 21:34:58 fhajny Exp $
 
-SHA1 (lz4-1.11.0.tar.gz) = abcd635a33f4cc94c71e34059aa09b0f0bbf680d
-RMD160 (lz4-1.11.0.tar.gz) = 211eac7dbdf91948460bf259b4b749180e0d965e
-SHA512 (lz4-1.11.0.tar.gz) = 5638a9ca76f333bea718b457588eadafd8dddbc4c8afcd8e21992805afff7af283283642558e52d1f1d4655dbe26f2aa85fa89dc365041ca621baf79c552f364
-Size (lz4-1.11.0.tar.gz) = 545646 bytes
-SHA1 (patch-Makefile.inc) = 7f27fb9d4cde9c14623c8fce167990bec0332161
-SHA1 (patch-lib_Makefile) = eac7656810c42c23028d96d364743623b19d7a6c
-SHA1 (patch-programs_Makefile) = bf3a8b296bfac8407c3e233c41fa037ba989876c
+SHA1 (lz4-1.11.1.tar.gz) = 1cf282891e007783ba9190a526695308c5970ee2
+RMD160 (lz4-1.11.1.tar.gz) = 43bebdef082f1e572a045a5cf46549825c1d1ab1
+SHA512 (lz4-1.11.1.tar.gz) = 1b9ecf6b5d0b53be6a7e28f85c63daeecfbf55dee2759dab5eb4647675975ccfe426152e382c30b8a8adb4038d40b312cceac4c56f348fb0977919869aa24669
+Size (lz4-1.11.1.tar.gz) = 553363 bytes
+SHA1 (patch-lib_Makefile) = 9d19c7629f0e5f54b6de351807086e07a00213e5
+SHA1 (patch-programs_Makefile) = 6074c9da5346ef36247d2c1e55190f21c064d371

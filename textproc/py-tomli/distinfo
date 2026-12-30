@@ -1,6 +1,6 @@
 $NetBSD: distinfo,v 1.8 2024/11/28 07:15:10 adam Exp $
 
-SHA1 (tomli-2.2.1.tar.gz) = 045ab36842a601db2f3cbe57d4a9ca5dffa0f98c
-RMD160 (tomli-2.2.1.tar.gz) = 0e95af5eeaec429d6302116c90c759261c487ddf
-SHA512 (tomli-2.2.1.tar.gz) = 7c10fc955944f5e1ca752ca60247623e3694cca0f504647a9cd78869bafc46a6902a764ca359403167957043e97c58520916f2cbc6aae39b7181b0d8d24cae96
-Size (tomli-2.2.1.tar.gz) = 17175 bytes
+SHA1 (tomli-2.5.0.tar.gz) = 8fb09997cb844264bc0a4f952a643e62097eb142
+RMD160 (tomli-2.5.0.tar.gz) = 5219ca997940646f23eddb975a5d4fc628dfc814
+SHA512 (tomli-2.5.0.tar.gz) = 3bc0038c1893af11db6e3384249e4ce69c676e4da69f135f3abe5fe18035991c31c4e9a5158f85c38cf486aee1a669d2667df7084de315ed9b668254f320488a
+Size (tomli-2.5.0.tar.gz) = 17662 bytes

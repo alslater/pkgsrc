@@ -1,6 +1,7 @@
 # $NetBSD: Makefile,v 1.45 2022/01/23 22:04:33 wiz Exp $
 
-DISTNAME=	zstd-1.5.7
+DISTNAME=	zstd-1.6.0
+PKGREVISION=	1
 CATEGORIES=	archivers
 MASTER_SITES=	${MASTER_SITE_GITHUB:=facebook/}
 GITHUB_TAG=	v${PKGVERSION_NOREV}
@@ -39,6 +40,9 @@ PKGCONFIG_OVERRIDE+=	lib/libzstd.pc.in
 MAKE_FLAGS=		MANDIR=${PREFIX}/${PKGMANDIR}
 MAKE_FLAGS+=		mandir=${PREFIX}/${PKGMANDIR}
 MAKE_FLAGS+=		INSTALL=${INSTALL:Q}
+# zstd 1.6.0 disables pre-1.0 (v0.5-v0.7) format decoding by default;
+# keep it, as 1.5.x and OmniOS do.
+MAKE_FLAGS+=            ZSTD_LEGACY_SUPPORT=5
 
 BUILD_TARGET=		allmost
 TEST_TARGET=		test

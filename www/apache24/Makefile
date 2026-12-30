@@ -5,10 +5,9 @@
 # to reference their own PRs this way, but this ends up
 # in NetBSD GNATS.
 
-DISTNAME=	httpd-2.4.69
+DISTNAME=	httpd-2.4.71
 PKGNAME=	${DISTNAME:S/httpd/apache/}
-PKGREVISION=	1
-#PKGREVISION=	0
+#PKGREVISION=	1
 CATEGORIES=	www
 MASTER_SITES=	${MASTER_SITE_APACHE:=httpd/}
 MASTER_SITES+=	http://archive.apache.org/dist/httpd/

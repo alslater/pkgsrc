@@ -1,6 +1,6 @@
 # $NetBSD: Makefile,v 1.13 2016/07/09 13:03:59 wiz Exp $
 
-VERSION=		4.3.3
+VERSION=		4.3.4
 DISTNAME=		omniORB-${VERSION}
 PKGNAME=		omniORB43-${VERSION}
 #PKGREVISION=		1
@@ -19,7 +19,7 @@ MAKE_FILE=		GNUmakefile
 
 GNU_CONFIGURE=	YES
 USE_LANGUAGES=	c c++
-USE_TOOLS+=	gmake
+USE_TOOLS+=	gmake pkg-config
 
 PKGCONFIG_OVERRIDE+= contrib/pkgconfig/omniCOS4.pc.in
 PKGCONFIG_OVERRIDE+= contrib/pkgconfig/omniCOSDynamic4.pc.in

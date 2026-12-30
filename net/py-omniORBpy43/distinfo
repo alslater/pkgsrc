@@ -1,10 +1,9 @@
 $NetBSD: distinfo,v 1.5 2015/12/25 20:09:28 joerg Exp $
 
-SHA1 (omniORBpy-4.3.3.tar.bz2) = 0c9d96178f8e186c6d028a1d1990953b3877df88
-RMD160 (omniORBpy-4.3.3.tar.bz2) = c7a2a660f8a8f8f66e9d7ffecd982a6f05f9e900
-SHA512 (omniORBpy-4.3.3.tar.bz2) = d7f458807d3c6f0934196b82b225e3702b970ab1d43a2bd69de766279e18e696ed8608e30e2406f03e5b8b19005b0748a0ec2d3769cd1b43ac80c669b962e400
-Size (omniORBpy-4.3.3.tar.bz2) = 760419 bytes
+SHA1 (omniORBpy-4.3.4.tar.bz2) = feaca2af589c19fea647256c497d5fadaee4ee84
+RMD160 (omniORBpy-4.3.4.tar.bz2) = dd442450103c87fc47232b47a46d0181d9ea4f04
+SHA512 (omniORBpy-4.3.4.tar.bz2) = b0b6f36ad9eb68fb44e2fee5dec6dee2da9437d600d1a9a089238a41de7b7b8bb068f5c940d8ffa84406e3de4cde52551a01e18631d2a23c9543583fd65adf45
+Size (omniORBpy-4.3.4.tar.bz2) = 761815 bytes
 SHA1 (patch-aa) = da768cb94abd970037675535b5350f84480f6ff3
 SHA1 (patch-modules_pyFixed.cc) = f3b6706343b0be2f2e1b37fd052e7dfc48a7b54c
 SHA1 (patch-python3_omniidl__be_dir.mk) = 68a5281bf5fe57a95bd3eb18917376ffdb6e2727
-SHA1 (patch-python_omniidl__be_dir.mk) = 04efb3b94429d94954ab9f1d20a53a31d93eb811

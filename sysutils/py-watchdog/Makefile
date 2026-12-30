@@ -1,8 +1,8 @@
 # $NetBSD: Makefile,v 1.27 2025/07/05 11:44:07 wiz Exp $
 
-DISTNAME=	watchdog-6.0.0
+DISTNAME=	watchdog-7.1.1
 PKGNAME=	${PYPKGPREFIX}-${DISTNAME}
-PKGREVISION=	1
+#PKGREVISION=	1
 CATEGORIES=	sysutils python
 MASTER_SITES=	${MASTER_SITE_PYPI:=w/watchdog/}
 
