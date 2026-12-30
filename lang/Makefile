@@ -5,6 +5,8 @@ COMMENT=	Programming languages
 
 SUBDIR+=	elixir
 SUBDIR+=	erlang
+SUBDIR+=	gcc3-c
+SUBDIR+=	gcc3-c++
 SUBDIR+=	gcc49
 SUBDIR+=	gcc49-libs
 SUBDIR+=	gcc8

@@ -24,8 +24,19 @@ _SYS_VARS.pgsql=	PG_LIB_EXT PGSQL_TYPE PGPKGSRCDIR
 
 .include "../../mk/bsd.prefs.mk"
 
-PGSQL_VERSION_DEFAULT?=		95
-PGSQL_VERSIONS_ACCEPTED?=	12 11 10 96 95 94
+PGSQL_VERSION_DEFAULT?=		12
+PGSQL_VERSIONS_ACCEPTED?=	12
+# The versions this tree carries.  A package's PGSQL_VERSIONS_ACCEPTED is
+# limited to these, so older versions it names are never selected or
+# scanned.
+PGSQL_VERSIONS_SUPPORTED?=	12
+_PGSQL_ACCEPTED:=		${PGSQL_VERSIONS_ACCEPTED}
+PGSQL_VERSIONS_ACCEPTED=	# filtered below
+.for pv in ${_PGSQL_ACCEPTED}
+.  if !empty(PGSQL_VERSIONS_SUPPORTED:M${pv})
+PGSQL_VERSIONS_ACCEPTED+=	${pv}
+.  endif
+.endfor
 
 # transform the list into individual variables
 .for pv in ${PGSQL_VERSIONS_ACCEPTED}

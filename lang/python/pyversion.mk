@@ -108,10 +108,14 @@ PYTHON_VERSIONS_ACCEPTED?=		315 312 27
 #PYTHON_VERSIONS_ACCEPTED+=		27
 #.endif
 PYTHON_VERSIONS_INCOMPATIBLE?=		# empty by default
+# The versions this tree carries.  A package's PYTHON_VERSIONS_ACCEPTED
+# is limited to these, so older versions it names are never selected or
+# scanned.
+PYTHON_VERSIONS_SUPPORTED?=		315 312 27
 
 # transform the list into individual variables
 .for pv in ${PYTHON_VERSIONS_ACCEPTED}
-.  if empty(PYTHON_VERSIONS_INCOMPATIBLE:M${pv})
+.  if empty(PYTHON_VERSIONS_INCOMPATIBLE:M${pv}) && !empty(PYTHON_VERSIONS_SUPPORTED:M${pv})
 _PYTHON_VERSION_${pv}_OK=	yes
 _PYTHON_VERSIONS_ACCEPTED+=	${pv}
 .  endif

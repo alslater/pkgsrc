@@ -108,10 +108,14 @@ _SYS_VARS.php=	PKG_PHP_VERSION PKG_PHP PHPPKGSRCDIR PHP_PKG_PREFIX \
 
 .include "../../mk/bsd.prefs.mk"
 
-PHP_VERSION_DEFAULT?=		74
+PHP_VERSION_DEFAULT?=		83
 PHP_VERSIONS_ACCEPTED?=		83 84
+# The versions this tree carries.  A package's PHP_VERSIONS_ACCEPTED is
+# limited to these, so older versions it names are never selected or
+# scanned.
+PHP_VERSIONS_SUPPORTED?=	83 84
 .for pv in ${PHP_VERSIONS_ACCEPTED}
-.  if empty(PHP_VERSIONS_INCOMPATIBLE:M${pv})
+.  if empty(PHP_VERSIONS_INCOMPATIBLE:M${pv}) && !empty(PHP_VERSIONS_SUPPORTED:M${pv})
 _PHP_VERSIONS_ACCEPTED+=	${pv}
 .  endif
 .endfor

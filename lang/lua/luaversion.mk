@@ -80,14 +80,18 @@ BUILD_DEFS+=		LUA_VERSION_DEFAULT
 BUILD_DEFS_EFFECTS+=	LUA_PACKAGE
 
 LUA_VERSION_DEFAULT?=	52
-LUA_VERSIONS_ACCEPTED?=	52 53 51
+LUA_VERSIONS_ACCEPTED?=	52 53
 LUA_VERSIONS_INCOMPATIBLE?=# empty
+# The versions this tree carries.  A package's LUA_VERSIONS_ACCEPTED is
+# limited to these, so older versions it names are never selected or
+# scanned.
+LUA_VERSIONS_SUPPORTED?=	52 53
 
 #
 # Resolve LUA_VERSIONS_INCOMPATBLE and generate the _OK vars.
 #
 .for v in ${LUA_VERSIONS_ACCEPTED}
-.if empty(LUA_VERSIONS_INCOMPATIBLE:M${v})
+.if empty(LUA_VERSIONS_INCOMPATIBLE:M${v}) && !empty(LUA_VERSIONS_SUPPORTED:M${v})
 _LUA_VERSION_${v}_OK=		yes
 _LUA_VERSIONS_ACCEPTED+=	${v}
 .endif
