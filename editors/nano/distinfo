@@ -1,7 +1,0 @@
-$NetBSD: distinfo,v 1.55 2019/09/09 16:04:17 wiedi Exp $
-
-SHA1 (nano-4.4.tar.xz) = 572a76c882d7255d73d71ebd745f7f44059560db
-RMD160 (nano-4.4.tar.xz) = 7cac253215b45767722384258c534fadb6c6a89e
-SHA512 (nano-4.4.tar.xz) = 1bf3aff2f68ed2c9903dccfbdb23a4a127fb74543797e56459141a7a30a34c024bfd6f845788bbd990bf3c72721465ed2d66bb47a1b1c8257b2b6f29834e11ef
-Size (nano-4.4.tar.xz) = 1488452 bytes
-SHA1 (patch-configure) = 4a618bf99332fcfce2413be14400b919d042cc30

@@ -1,5 +1,0 @@
-@comment $NetBSD: PLIST.local,v 1.2 2009/06/14 18:04:30 joerg Exp $
-bin/preline
-libexec/courier/modules/local/courierdeliver
-libexec/courier/modules/local/courierlocal
-share/examples/courier/module.local

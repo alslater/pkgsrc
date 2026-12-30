@@ -1,7 +1,0 @@
-$NetBSD: distinfo,v 1.8 2019/05/08 01:25:47 gutteridge Exp $
-
-SHA1 (mate-netbook-1.22.1.tar.xz) = 576d882961eb9c0e0c5c5f9b210f6a1a9e46304a
-RMD160 (mate-netbook-1.22.1.tar.xz) = 0d822d6c753a79ce1855171f8dee27d27253158b
-SHA512 (mate-netbook-1.22.1.tar.xz) = d0ba10d798e779e89b656a5bab2f5524c36755d58b877ba18482171c7673c5217ecf39b8098ff7b258634fbae62638d70bdf11e17f02f47c68ca96058f0ebb03
-Size (mate-netbook-1.22.1.tar.xz) = 307776 bytes
-SHA1 (patch-maximus_xutils.c) = b44ac9b31e25ee1e7b93ffa8b16ac7f6da407e0a

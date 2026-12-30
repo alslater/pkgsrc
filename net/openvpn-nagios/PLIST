@@ -1,2 +1,0 @@
-@comment $NetBSD: PLIST,v 1.1 2013/02/10 05:57:41 manu Exp $
-${OPENVPN_PLUGINSDIR}/openvpn-nagios.la

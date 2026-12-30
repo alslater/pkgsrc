@@ -1,6 +1,0 @@
-$NetBSD: distinfo,v 1.6 2016/10/25 12:58:07 schmonz Exp $
-
-SHA1 (Ouch-0.0410.tar.gz) = 9b6e93ebd6c6bb50bcc8cad766e0face45b8422d
-RMD160 (Ouch-0.0410.tar.gz) = 464b44f5bd34c5cb3087551f9f5f7935730022c7
-SHA512 (Ouch-0.0410.tar.gz) = 3f5159447ee0881eddeb8a94c94925a5d75f2146999ce699c0c31ce88c1ff7501779629e5294060ef3e5a14fa0249417dac3285d96f05b8fd8a3cbc242873213
-Size (Ouch-0.0410.tar.gz) = 13344 bytes

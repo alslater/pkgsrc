@@ -1,3 +1,0 @@
-@comment $NetBSD: PLIST,v 1.1.1.1 2009/03/02 16:46:26 manu Exp $
-${PYSITELIB}/_lasso.la
-${PYSITELIB}/lasso.py

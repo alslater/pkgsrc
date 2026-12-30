@@ -1,6 +1,0 @@
-$NetBSD: distinfo,v 1.4 2016/11/18 12:41:35 tsutsui Exp $
-
-SHA1 (rsvg2-3.1.0.gem) = a50510867cf085267bc4c3769b6fbd3caa9688e1
-RMD160 (rsvg2-3.1.0.gem) = 83c1f1756165ae94cfbc8c33c6f3b5a787512ed8
-SHA512 (rsvg2-3.1.0.gem) = e91f7bd677ac579c01dbd8995fee223bb20133def2038f89fc02d2dbebe307f161a18b4083c270d0953223573b098da96fd6187fd0790ff06c5b378d8fc9347b
-Size (rsvg2-3.1.0.gem) = 13824 bytes

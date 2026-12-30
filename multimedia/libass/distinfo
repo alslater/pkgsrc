@@ -1,6 +1,0 @@
-$NetBSD: distinfo,v 1.10 2016/11/01 20:15:28 maya Exp $
-
-SHA1 (libass-0.13.4.tar.xz) = 94310b35ccb997d0b9b61cfcd2eaa51d4c7f191c
-RMD160 (libass-0.13.4.tar.xz) = d7663b360146c528f74a9e6356ea2982393f017b
-SHA512 (libass-0.13.4.tar.xz) = a46712069684755193df423753216bb4584e561ebec2202f059d8a206616d936b74b401cc53e62040f06c42b4840033003deac39d1b4bae7655b465fcab24f9d
-Size (libass-0.13.4.tar.xz) = 350840 bytes

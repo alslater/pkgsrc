@@ -1,3 +1,0 @@
-@comment $NetBSD: PLIST,v 1.2 2009/06/14 17:50:24 joerg Exp $
-${EMACS_LISPPREFIX}/matlab-mode/matlab.el
-${EMACS_LISPPREFIX}/matlab-mode/matlab.elc

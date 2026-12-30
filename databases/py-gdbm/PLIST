@@ -1,2 +1,0 @@
-@comment $NetBSD: PLIST,v 1.4 2011/11/03 12:21:41 obache Exp $
-${PYLIB}/lib-dynload/${GDBM_MODNAME}.so

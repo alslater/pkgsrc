@@ -1,6 +1,0 @@
-$NetBSD: distinfo,v 1.16 2016/12/12 09:42:26 wiz Exp $
-
-SHA1 (Exception-Class-1.41.tar.gz) = 4f3ae4bd0aaf83896d583e867a18c1d08dd41324
-RMD160 (Exception-Class-1.41.tar.gz) = 185151c66e12b0c49f5288c2e35fcdab9fb3ec83
-SHA512 (Exception-Class-1.41.tar.gz) = 32fce6b6307a6fffcbb8f1f0b0955f2a6ff3701fb8a8b1350cb60666591871ed2ac537bfe26a002578347f29b8f1c831f43bb8d66f76c798de0e401075e55f79
-Size (Exception-Class-1.41.tar.gz) = 45432 bytes

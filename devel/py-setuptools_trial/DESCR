@@ -1,2 +1,0 @@
-Setuptools plugin that makes unit tests execute with Twisted's trial
-instead of pyunit.

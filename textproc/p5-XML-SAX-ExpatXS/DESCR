@@ -1,3 +1,0 @@
-This module is a direct XS implementation of Perl SAX parser
-using Expat. XML::SAX::Expat is implemented as a layer over
-XML::Parser.

@@ -1,6 +1,0 @@
-$NetBSD: distinfo,v 1.19 2019/08/17 19:13:19 gutteridge Exp $
-
-SHA1 (xfce4-appfinder-4.14.0.tar.bz2) = d0ceed5c05b6e411d1538d9727c818a52f441cf2
-RMD160 (xfce4-appfinder-4.14.0.tar.bz2) = 553bbcfdefd88f24b0524235f61e495a2b1300e1
-SHA512 (xfce4-appfinder-4.14.0.tar.bz2) = 94c7266fc7c738107f1674ea3d705aa4168d9f2ecada97dc3e97c85c3857bd37a2e6517028fb51dd4663eaba4bf758927879c7fdbff83df79f8648c61944402c
-Size (xfce4-appfinder-4.14.0.tar.bz2) = 519705 bytes

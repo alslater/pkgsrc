@@ -1,6 +1,0 @@
-$NetBSD: distinfo,v 1.5 2016/12/16 11:49:16 adam Exp $
-
-SHA1 (sassc-3.4.0.tar.gz) = 1bc1aa26028c75d78da205e0d74787c4ae3432c7
-RMD160 (sassc-3.4.0.tar.gz) = 34ffd1fa31c592e69dfd6be6dc4f4d49af380fee
-SHA512 (sassc-3.4.0.tar.gz) = add5722948a07b3493a24a2d90e3da77fcd5b156e53b02330096408f528c8b10509d8dce006f81182238a8a34dca1e3fb6b44b4938864c07d1b53dbfbee608b1
-Size (sassc-3.4.0.tar.gz) = 22984 bytes

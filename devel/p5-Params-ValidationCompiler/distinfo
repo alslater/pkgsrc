@@ -1,6 +1,0 @@
-$NetBSD: distinfo,v 1.5 2016/12/12 09:45:19 wiz Exp $
-
-SHA1 (Params-ValidationCompiler-0.21.tar.gz) = 9c7338aded50af8b5f8604a0c02539c4f46c0563
-RMD160 (Params-ValidationCompiler-0.21.tar.gz) = e1d347243d6423f906225d31ab3c54d8427cbdc8
-SHA512 (Params-ValidationCompiler-0.21.tar.gz) = 27181fa27310147560ffd28ecf703c2bdb7cf3c7b91572aed8fc379f4d9b97cf9540db063a4be36789df0c40bb8e07036d48319d17759389956c151b739c5baf
-Size (Params-ValidationCompiler-0.21.tar.gz) = 39789 bytes

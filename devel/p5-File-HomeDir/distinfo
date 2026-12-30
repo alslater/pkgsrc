@@ -1,6 +1,0 @@
-$NetBSD: distinfo,v 1.14 2015/11/03 03:28:15 agc Exp $
-
-SHA1 (File-HomeDir-1.004.tar.gz) = 7d2ceddfd2f331cc1ac0dc160b0d4a91302ee418
-RMD160 (File-HomeDir-1.004.tar.gz) = e03880af305115ac9edf542ba6d3eb251ecd434c
-SHA512 (File-HomeDir-1.004.tar.gz) = 21671f6badb23fc7e89ef7507266a0b85b9bbf38897b24651f6a84795b5174dd4bfa43251231cbdb1566183e12b253e2504f1fe0f8e195c35d9b5e3d639aa334
-Size (File-HomeDir-1.004.tar.gz) = 35400 bytes

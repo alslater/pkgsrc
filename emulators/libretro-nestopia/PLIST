@@ -1,3 +1,0 @@
-@comment $NetBSD: PLIST,v 1.1 2015/04/10 03:16:18 snj Exp $
-lib/libretro/nestopia_libretro.so
-share/libretro-nestopia/NstDatabase.xml

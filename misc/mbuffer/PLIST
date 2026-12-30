@@ -1,3 +1,0 @@
-@comment $NetBSD: PLIST,v 1.1 2014/05/08 11:21:24 jperkin Exp $
-bin/mbuffer
-man/man1/mbuffer.1

@@ -1,3 +1,0 @@
-SOCI is a database access library for C++.  It provides a natural
-interface with extensive STL integration.  A number of major database
-servers are accessible.

@@ -1,1 +1,0 @@
-bin/ffi-yajl-bench @PREFIX@/bin/ffi-yajl-bench@RUBY_SUFFIX@

@@ -1,7 +1,0 @@
-$NetBSD: distinfo,v 1.8 2016/12/11 11:08:12 adam Exp $
-
-SHA1 (wavpack-5.0.0.tar.bz2) = 3f5e7ac02ab931da68812578be4710906055427e
-RMD160 (wavpack-5.0.0.tar.bz2) = c5cfcc91436791e17761fe14b20400ffde0f042f
-SHA512 (wavpack-5.0.0.tar.bz2) = c3b237ae1893861870f83c43fe084efcfb03997142b30ce79f1583fa8440c546198d542bf3c9bbd80f58823dd34195827dacf89850b34140ac1f10ceb41852ff
-Size (wavpack-5.0.0.tar.bz2) = 807953 bytes
-SHA1 (patch-configure) = 10539a259d8b4442281cb41d0fa596fb84b8821a

@@ -1,6 +1,0 @@
-$NetBSD: distinfo,v 1.47 2016/11/01 16:44:15 taca Exp $
-
-SHA1 (sequel-4.40.0.gem) = a26790d1e5bd0ea92b501d6e009119c2f19ad64e
-RMD160 (sequel-4.40.0.gem) = 1bd03addbe9bb0a1da9194b477abcd7c685a92cd
-SHA512 (sequel-4.40.0.gem) = 9bb34d34355ef695edb29c336340e8024cd84f4cd5faed873dff79a535fed6bb7de61b1adf2f58d1ccb22cd94f5640bdbce7196e04816a4a413c6d0147a05b41
-Size (sequel-4.40.0.gem) = 1383936 bytes

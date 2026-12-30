@@ -1,8 +1,0 @@
-@comment $NetBSD$
-cx_Oracle-doc/LICENSE.txt
-cx_Oracle-doc/README.txt
-${PYSITELIB}/cx_Oracle-${PKGVERSION}.0-py${PYVERSSUFFIX}.egg-info/PKG-INFO
-${PYSITELIB}/cx_Oracle-${PKGVERSION}.0-py${PYVERSSUFFIX}.egg-info/SOURCES.txt
-${PYSITELIB}/cx_Oracle-${PKGVERSION}.0-py${PYVERSSUFFIX}.egg-info/dependency_links.txt
-${PYSITELIB}/cx_Oracle-${PKGVERSION}.0-py${PYVERSSUFFIX}.egg-info/top_level.txt
-${PYSITELIB}/cx_Oracle.so

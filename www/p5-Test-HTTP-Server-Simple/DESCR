@@ -1,2 +1,0 @@
-The Perl 5 module Test::HTTP::Server::Simple is a mixin class
-providing methods to test an HTTP::Server::Simple-based web server.

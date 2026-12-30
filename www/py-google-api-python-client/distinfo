@@ -1,6 +1,0 @@
-$NetBSD: distinfo,v 1.8 2016/11/07 11:03:11 wiz Exp $
-
-SHA1 (google-api-python-client-1.5.5.tar.gz) = 6d2e73d5dbb9ae01acc1351275027a76927ac1a7
-RMD160 (google-api-python-client-1.5.5.tar.gz) = 2a5e18b76276306a33ab4553564e7f3d7d677e72
-SHA512 (google-api-python-client-1.5.5.tar.gz) = c9a3e0095cb875c20b54889ddf6467053a20a9a106c475810412fe5107dd02d509c266cdbc292969767909bae85dc43fd853c2d904b2bb325ccdb050a82eab31
-Size (google-api-python-client-1.5.5.tar.gz) = 3680225 bytes

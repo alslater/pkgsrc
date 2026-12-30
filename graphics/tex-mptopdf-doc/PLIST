@@ -1,3 +1,0 @@
-@comment $NetBSD: PLIST,v 1.2 2013/12/03 20:04:35 minskim Exp $
-man/man1/mptopdf.1
-share/texmf-dist/doc/context/scripts/mkii/mptopdf.man

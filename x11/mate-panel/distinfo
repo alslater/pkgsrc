@@ -1,6 +1,0 @@
-$NetBSD: distinfo,v 1.7 2019/05/08 01:16:56 gutteridge Exp $
-
-SHA1 (mate-panel-1.22.1.tar.xz) = 13ebb29a784814e9b48033b9f79ad687d8dd68f1
-RMD160 (mate-panel-1.22.1.tar.xz) = 33532c633f02ab4e78e174508383157af213ee10
-SHA512 (mate-panel-1.22.1.tar.xz) = 023599a2c0a879e32df11fc09d7526a54b8dc5248173c940e61df1dd9cbe8c04e4c916da89f5a64e44fe3f99462d56c72849314fc182c0af58a7c19e1fac642f
-Size (mate-panel-1.22.1.tar.xz) = 2142620 bytes

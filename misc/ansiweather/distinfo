@@ -1,6 +1,0 @@
-$NetBSD: distinfo,v 1.5 2016/12/18 18:57:05 maya Exp $
-
-SHA1 (ansiweather-1.09.tar.gz) = 69393eb1e7c27277e8893510423fc92b4731935d
-RMD160 (ansiweather-1.09.tar.gz) = 4b193b1212a1bd9ace64a2ca42a025a7d0b441c5
-SHA512 (ansiweather-1.09.tar.gz) = ea08492c5d1e7f2aa2ce020ea85029a683de0195de8baeb32451c2687821ba58f9f401d1b8134abf047bfdb05fb11def0504ed90d042383add794343cf5fc13d
-Size (ansiweather-1.09.tar.gz) = 17360 bytes

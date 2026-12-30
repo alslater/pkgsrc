@@ -1,3 +1,0 @@
-@comment $NetBSD: PLIST,v 1.1 2016/02/14 13:59:12 leot Exp $
-lib/zathura/djvu.so
-share/applications/zathura-djvu.desktop

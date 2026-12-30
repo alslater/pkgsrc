@@ -1,6 +1,0 @@
-$NetBSD: distinfo,v 1.4 2016/11/18 12:41:35 tsutsui Exp $
-
-SHA1 (clutter-gstreamer-3.1.0.gem) = 239fb8025feaafa4b445e74b6782277b8457c5ff
-RMD160 (clutter-gstreamer-3.1.0.gem) = 50e74edc83415dc80005c75b062fa4716b917bff
-SHA512 (clutter-gstreamer-3.1.0.gem) = 6bb00504fdb4bcaec3d835dfd5614d8f20982027c794ffb3cf8be6f4175a9b3adc70c033e823729f6930b53c228f80a0342481af592d7928c25d5675d4cdcc9e
-Size (clutter-gstreamer-3.1.0.gem) = 61440 bytes

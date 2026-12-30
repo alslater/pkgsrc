@@ -1,2 +1,0 @@
-This module allows code attributes of methods to be introspected using
-Moose meta method objects.

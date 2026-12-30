@@ -1,3 +1,0 @@
-@comment $NetBSD: PLIST,v 1.1 2012/11/29 08:38:20 ryoon Exp $
-lib/gstreamer-1.0/libgstximagesink.la
-lib/gstreamer-1.0/libgstxvimagesink.la

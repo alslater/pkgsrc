@@ -1,3 +1,0 @@
-@comment $NetBSD: PLIST,v 1.2 2009/02/13 21:33:00 abs Exp $
-libexec/if-psprint
-man/man8/if-psprint.8

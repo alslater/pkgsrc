@@ -1,3 +1,0 @@
-An implementation of RFC 2617 - Digest Access Authentication.  At this time
-the gem does not fully integrate with Net::HTTP and can be used for with
-other HTTP clients.

@@ -1,3 +1,0 @@
-This module is a very optimized version of Clone::More. By taking
-advantage of one of Clone::More's 'OPTIMIZATION_HACKS' as well as
-removing all the Pure Perl from the "More.pm"

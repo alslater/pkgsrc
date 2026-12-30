@@ -1,8 +1,0 @@
-$NetBSD: distinfo,v 1.55 2017/10/26 15:01:38 tez Exp $
-
-SHA1 (wget-1.21.tar.gz) = 267451bb8de36cc7ac9c7c0403b2dce8854c1d97
-RMD160 (wget-1.21.tar.gz) = d0ff705d6ea4a6d94e4835a431f6315f0f4cc16c
-SHA512 (wget-1.21.tar.gz) = 13313a98f91ef34ad90103f076285549eb4887d77953e9f192d3b0667642b5ceb9e2e30091f766cbf1d6ed423499c497ed85d826f3f3e92f0711aa06d8303c5a
-Size (wget-1.21.tar.gz) = 4866788 bytes
-SHA1 (patch-configure) = ec80906b9fccf1cb216575fdac8145e53b48b17b
-SHA1 (patch-doc_wget.texi) = 6db25b3500ff4617b5ade34d9013b1f9876104f8

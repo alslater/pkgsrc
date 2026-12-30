@@ -1,3 +1,0 @@
-@comment $NetBSD: PLIST,v 1.2 2009/06/14 18:24:57 joerg Exp $
-bin/keylaunch
-share/examples/keylaunch/keylaunch.rc

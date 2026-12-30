@@ -1,8 +1,0 @@
-$NetBSD: distinfo,v 1.19 2016/11/07 13:02:45 schmonz Exp $
-
-SHA1 (xapian-omega-1.4.1.tar.xz) = 9f182e58a9355d76bc567030a72f6e3c0cce9c68
-RMD160 (xapian-omega-1.4.1.tar.xz) = e17c8848624e299fa59debcb73d03e6bdbb26f0d
-SHA512 (xapian-omega-1.4.1.tar.xz) = 19891f5d0e901027e734041fc29b223ef002029b9ffdb91797b8b382132fcf7c335114ca7bec0ff21970a7435758e24675f1577dbb615f3cacad105d8ee91415
-Size (xapian-omega-1.4.1.tar.xz) = 494868 bytes
-SHA1 (patch-aa) = 044771ca449b9d2f29695d8034c3d90aa7aa0200
-SHA1 (patch-ab) = 6de115aab051256e911d61d69255f5af8916f058

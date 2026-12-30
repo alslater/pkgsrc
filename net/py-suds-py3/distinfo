@@ -1,6 +1,0 @@
-$NetBSD: distinfo,v 1.2 2015/11/04 00:35:32 agc Exp $
-
-SHA1 (suds-py3-1.4.5.0.tar.gz) = 9b841a827801022417aec207a6308567a645c28f
-RMD160 (suds-py3-1.4.5.0.tar.gz) = 1ed24c90ecad83b7d998bf687ad01917f2fbc361
-SHA512 (suds-py3-1.4.5.0.tar.gz) = 041c74ba87ec3cf87bf2249c850348c6df695ec5eeeb5364848d112353523809020f12ecef4db46ca22acdaf1df6201794fb3f90bd34666ae295e117062ad267
-Size (suds-py3-1.4.5.0.tar.gz) = 87187 bytes

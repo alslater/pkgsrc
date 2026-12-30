@@ -1,5 +1,0 @@
-@comment $NetBSD: PLIST,v 1.10 2009/11/13 23:12:02 christos Exp $
-bin/xpdf
-man/man1/xpdf.1
-man/man5/xpdfrc.5
-share/examples/xpdf/xpdfrc

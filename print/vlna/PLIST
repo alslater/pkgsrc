@@ -1,3 +1,0 @@
-@comment $NetBSD: PLIST,v 1.1 2015/05/28 11:55:19 markd Exp $
-bin/vlna
-man/man1/vlna.1

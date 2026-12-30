@@ -1,3 +1,0 @@
-bmp-pulse is an output plugin for the Beep Media Player program that
-allows it to output sound using the PulseAudio sound server (mainly
-used by the GNOME desktop).

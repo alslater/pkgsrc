@@ -1,3 +1,0 @@
-@comment $NetBSD: PLIST,v 1.1 2015/02/25 15:32:19 wiz Exp $
-bin/texi2mdoc
-man/man1/texi2mdoc.1

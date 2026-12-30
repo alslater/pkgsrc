@@ -1,3 +1,0 @@
-The Perl 5 module Parse::Method::Signatures is inspired by
-Perl6::Signature but streamlined to just support the subset deemed
-useful for TryCatch and MooseX::Method::Signatures.

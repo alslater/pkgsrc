@@ -1,1 +1,0 @@
-bin/tilt @PREFIX@/bin/tilt@RUBY_SUFFIX@

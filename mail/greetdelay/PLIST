@@ -1,3 +1,0 @@
-@comment $NetBSD: PLIST,v 1.2 2012/03/08 01:07:39 joerg Exp $
-bin/greetdelay
-man/man1/greetdelay.1

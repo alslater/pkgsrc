@@ -1,6 +1,0 @@
-$NetBSD: distinfo,v 1.17 2016/12/12 13:46:52 wiz Exp $
-
-SHA1 (abcm2ps-8.13.1.tar.gz) = 911d896be73326b6da8e5df6235003199fde1a87
-RMD160 (abcm2ps-8.13.1.tar.gz) = 911ed44311defaac8e5dbd7e3fe4cae6c716afdb
-SHA512 (abcm2ps-8.13.1.tar.gz) = 4ce230b9df99773db579874fd082d3ce503a2247e903d6c96744c3b7b7986bade7e1f5cb12849650500ed809ea5018d2e06bf7a3f9e0a10f3244f51ec3b06dc1
-Size (abcm2ps-8.13.1.tar.gz) = 239142 bytes

@@ -1,3 +1,0 @@
-@comment $NetBSD: PLIST,v 1.4 2016/08/11 12:51:15 schmonz Exp $
-include/swill.h
-lib/libswill.la

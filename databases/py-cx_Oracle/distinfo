@@ -1,6 +1,0 @@
-$NetBSD: distinfo,v 1.2 2015/11/03 01:56:27 agc Exp $
-
-SHA1 (cx_Oracle-7.0.tar.gz) = a525bc005371057ed127c1df70c77f87e9321d77
-RMD160 (cx_Oracle-7.0.tar.gz) = ebcebdac01e7ffc3d57de0bc77be4ec88e732bd3
-SHA512 (cx_Oracle-7.0.tar.gz) = 183bed3253a0781315530312d157af0e03fefa15b25a27085446ed14e106ccccefcf0b8e760550f791d50cd72143e397c805d845b58cb981f8592d767fb52d93
-Size (cx_Oracle-7.0.tar.gz) = 1044969 bytes

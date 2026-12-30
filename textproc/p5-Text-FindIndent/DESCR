@@ -1,2 +1,0 @@
-This is a module that attempts to intuit the underlying indent "policy" for
-a text file (most likely a source code file).

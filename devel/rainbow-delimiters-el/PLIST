@@ -1,3 +1,0 @@
-@comment $NetBSD: PLIST,v 1.1 2014/04/20 19:05:08 wiz Exp $
-${EMACS_LISPPREFIX}/rainbow-delimiters.el
-${EMACS_LISPPREFIX}/rainbow-delimiters.elc

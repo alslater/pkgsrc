@@ -1,3 +1,0 @@
-@comment $NetBSD: PLIST,v 1.1 2016/03/12 12:03:54 tnn Exp $
-bin/hexcurse
-man/man1/hexcurse.1

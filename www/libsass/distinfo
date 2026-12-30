@@ -1,6 +1,0 @@
-$NetBSD: distinfo,v 1.5 2016/12/16 11:49:16 adam Exp $
-
-SHA1 (libsass-3.4.0.tar.gz) = e71b917bc7ef2c509917a6165b68b9b2a8da0ce9
-RMD160 (libsass-3.4.0.tar.gz) = 5470831e9a33c202eb384f1aa4ea80194ad08aa7
-SHA512 (libsass-3.4.0.tar.gz) = 8343314d987996081ac150263349cd13b2a75223321161c25c9d4f4eb114a8e84f9846dbad368b6e0e30b1560ea35abb0327b115195459ea093c0f410bb4aad3
-Size (libsass-3.4.0.tar.gz) = 301546 bytes

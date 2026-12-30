@@ -1,7 +1,0 @@
-$NetBSD: distinfo,v 1.31 2019/10/03 02:59:41 gutteridge Exp $
-
-SHA1 (xfce4-panel-4.14.1.tar.bz2) = 40078f0050bcabd79766eefd2cb2aa5efd93b521
-RMD160 (xfce4-panel-4.14.1.tar.bz2) = 1ecef3d98c872f181603b5914d5090e82a79f6f6
-SHA512 (xfce4-panel-4.14.1.tar.bz2) = 1c86362489677f2e04cf3b98dbc1a80b4998335c00a47d256e741446f00437ad04539041648848eca1f45fa1fa70974ca6cf65cb7f762a79a46c16484557e400
-Size (xfce4-panel-4.14.1.tar.bz2) = 1294087 bytes
-SHA1 (patch-migrate_Makefile.in) = bf71d8ff41cfe4ce60e7e1887858b5474f1fe11c

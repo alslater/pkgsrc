@@ -1,2 +1,0 @@
-The Perl 5 module Plack::Handler::AnyEvent::HTTPD is a Plack handler
-to run PSGI apps on AnyEvent::HTTPD module.

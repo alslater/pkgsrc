@@ -1,6 +1,0 @@
-$NetBSD: distinfo,v 1.11 2016/11/26 12:52:02 prlw1 Exp $
-
-SHA1 (eog-3.20.5.tar.xz) = 145d848ee3ce7fa9668f14a837c8add28af70b92
-RMD160 (eog-3.20.5.tar.xz) = 6f806acde647a9c9b7fbc50956c4b42d14e621d8
-SHA512 (eog-3.20.5.tar.xz) = b4256cfe5f42921efd58d7ce09fa2a82d0328e1fe4cd94e953cc161c23b5079d05b89106ec78c670079d0b6ff0f31eeff25d67c259a600dbb4a0afe25b5d93a1
-Size (eog-3.20.5.tar.xz) = 4622880 bytes

@@ -1,6 +1,0 @@
-$NetBSD: distinfo,v 1.2 2016/11/04 10:47:36 fhajny Exp $
-
-SHA1 (ivykis-0.40.tar.gz) = a9d2b623072a8eb7c5c45ef718ba15d435fd3fb9
-RMD160 (ivykis-0.40.tar.gz) = a068e1d73cc28dde4611dd9d4d9acfdcdb76fb7e
-SHA512 (ivykis-0.40.tar.gz) = 3b9934b0fa0228792049c0492d58d7f9600dbed38b516e78d4b72104a6de86aceca1aa514afcf5e53d917ef48502061abdde426609f983ec3cf9af9081eb9c9f
-Size (ivykis-0.40.tar.gz) = 447906 bytes

@@ -1,6 +1,0 @@
-$NetBSD: distinfo,v 1.62 2016/12/02 12:21:17 adam Exp $
-
-SHA1 (Django-1.10.4.tar.gz) = 8629ec973aa868f03cd24fbd772ef9c0cf037e38
-RMD160 (Django-1.10.4.tar.gz) = 682378cd8f44866ef3453900daef0471d777cdfd
-SHA512 (Django-1.10.4.tar.gz) = 0ea5d0eb4779c5e87de959be5f77205775c27853fd4baab63ca6a2628306471467c5d772957cde10d78a8aa0416c9ec8f6598721f51b6cba93ecb223dc90eac6
-Size (Django-1.10.4.tar.gz) = 7735213 bytes

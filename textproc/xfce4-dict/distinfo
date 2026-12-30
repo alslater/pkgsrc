@@ -1,6 +1,0 @@
-$NetBSD: distinfo,v 1.5 2019/10/12 10:51:02 gutteridge Exp $
-
-SHA1 (xfce4-dict-0.8.3.tar.bz2) = ece031bc1855a204333ada180bdc17a4ae87d619
-RMD160 (xfce4-dict-0.8.3.tar.bz2) = b35837a844a8b4752100ebf2b9fe178741646def
-SHA512 (xfce4-dict-0.8.3.tar.bz2) = d4779a928e351c06d8866d1eefcf2efb5f364b64591a76abd19b87ac08905196b436725db3660e694b7071a534ebd9b08f298945a515fcaf335b74ce15eb0617
-Size (xfce4-dict-0.8.3.tar.bz2) = 491964 bytes

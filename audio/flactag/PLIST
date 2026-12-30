@@ -1,3 +1,0 @@
-@comment $NetBSD: PLIST,v 1.2 2012/11/06 18:38:33 drochner Exp $
-bin/flactag
-man/man1/flactag.1

@@ -1,3 +1,0 @@
-@comment $NetBSD: PLIST,v 1.2 2012/03/08 01:13:42 joerg Exp $
-bin/knc
-man/man1/knc.1

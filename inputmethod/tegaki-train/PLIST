@@ -1,3 +1,0 @@
-@comment $NetBSD: PLIST,v 1.2 2012/04/08 20:21:50 wiz Exp $
-bin/tegaki-train
-${PYSITELIB}/${EGG_FILE}

@@ -1,6 +1,0 @@
-$NetBSD: distinfo,v 1.2 2016/11/20 10:57:31 alnsn Exp $
-
-SHA1 (LDoc-1.4.5.tar.gz) = 10d8863d5d1eddc3340a7c8951d83f7def2753fb
-RMD160 (LDoc-1.4.5.tar.gz) = dfd4c8c212302978028f75a7a45eb2eeb6e9c555
-SHA512 (LDoc-1.4.5.tar.gz) = 11a8177aab110157ee7b7aca8627b41059da748bdc795ba8233f82c7b9f1273d4607288f5ad45c53f492862c653f734cbe48abdb994c74897a46ccb3b3dd8281
-Size (LDoc-1.4.5.tar.gz) = 125931 bytes

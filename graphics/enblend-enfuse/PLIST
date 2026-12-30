@@ -1,5 +1,0 @@
-@comment $NetBSD: PLIST,v 1.2 2009/12/16 21:28:35 adam Exp $
-bin/enblend
-bin/enfuse
-man/man1/enblend.1
-man/man1/enfuse.1

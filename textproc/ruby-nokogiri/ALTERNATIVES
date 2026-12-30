@@ -1,1 +1,0 @@
-bin/nokogiri @PREFIX@/bin/nokogiri@RUBY_SUFFIX@

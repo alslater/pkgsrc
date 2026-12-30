@@ -1,6 +1,0 @@
-$NetBSD: distinfo,v 1.7 2016/12/16 12:53:06 mef Exp $
-
-SHA1 (Contextual-Return-0.004010.tar.gz) = 8aaf6e730fbcaffaaf14ad9b594fc1e4f7b444f5
-RMD160 (Contextual-Return-0.004010.tar.gz) = 92db8b10a957d4064dadab0e067045a1832a846d
-SHA512 (Contextual-Return-0.004010.tar.gz) = 505ccaff631b3cc0daaef3458ab7fcede4948ae9767ebe9b0751a4be040933bf8d35b66f837acf5988ae9ed76a44c9f0f3b65d9b377b1fe74e5a8ae2c28c10bf
-Size (Contextual-Return-0.004010.tar.gz) = 40832 bytes

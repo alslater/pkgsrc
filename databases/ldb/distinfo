@@ -1,9 +1,0 @@
-$NetBSD: distinfo,v 1.4 2019/11/10 16:58:06 adam Exp $
-
-SHA1 (ldb-2.0.7.tar.gz) = f80b43fd7461fccfd14d9f81eb83c3bd1543940f
-RMD160 (ldb-2.0.7.tar.gz) = b0ab5252ab728471f83e73bfe9c0406127ba928b
-SHA512 (ldb-2.0.7.tar.gz) = 0b1bd5970421c32bee1209179eac60682d7304aca597bca11dd477903f59b53a2fbc7d9e1717809e9a8e550564a9ca9139dd1127b9f4cefcc2437d7c8050985a
-Size (ldb-2.0.7.tar.gz) = 1674063 bytes
-SHA1 (patch-buildtools_wafsamba_samba__conftests.py) = 813c639e404e3b301444decae318c702c87f0cc1
-SHA1 (patch-buildtools_wafsamba_samba__install.py) = d801340617da325e3bb70a90350e45cc8e383c2d
-SHA1 (patch-buildtools_wafsamba_samba__utils.py) = 0a587421870c1974175fadbb02dde215f35938f2

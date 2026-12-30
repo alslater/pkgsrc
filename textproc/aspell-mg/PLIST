@@ -1,5 +1,0 @@
-@comment $NetBSD: PLIST,v 1.1 2013/04/11 23:37:47 rodent Exp $
-lib/aspell/malagasy.alias
-lib/aspell/mg.multi
-lib/aspell/mg.rws
-share/aspell/mg.dat

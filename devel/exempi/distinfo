@@ -1,6 +1,0 @@
-$NetBSD: distinfo,v 1.10 2016/08/11 00:35:40 mef Exp $
-
-SHA1 (exempi-2.5.1.tar.bz2) = 445c20c1bad06c75ca5d1963662c25dd9bdf8e1d
-RMD160 (exempi-2.5.1.tar.bz2) = 5bf9d72d7cde0916f38b7a9499f75b66e0ad4009
-SHA512 (exempi-2.5.1.tar.bz2) = 97f2a688e1f92e219d0b68b077608112373cf3e6cbfe4141bbb9c3d1f416926bfd568957c1d0a081b95b524cbd500da0b7bca0ce45e1e8611818f66bcb1b6518
-Size (exempi-2.5.1.tar.bz2) = 3659352 bytes

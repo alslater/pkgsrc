@@ -1,2 +1,0 @@
-An extension for File::Find::Rule to work with file permission bits and
-determine whether a given user can read, write or execute files.

@@ -1,7 +1,0 @@
-$NetBSD: distinfo,v 1.24 2016/04/17 09:52:28 wiz Exp $
-
-SHA1 (apache-ant-1.10.5-bin.tar.bz2) = 0a8b4cfc3c77bdd270fe1a618465de31e12fdbe5
-RMD160 (apache-ant-1.10.5-bin.tar.bz2) = bc2823d7ce5a83ff3078f6997c147efe33872643
-SHA512 (apache-ant-1.10.5-bin.tar.bz2) = a7f1e0cec9d5ed1b3ab6cddbb9364f127305a997bbc88ecd734f9ef142ec0332375e01ace3592759bb5c3307cd9c1ac0a78a30053f304c7030ea459498e4ce4e
-Size (apache-ant-1.10.5-bin.tar.bz2) = 4730768 bytes
-SHA1 (patch-aa) = 5f614ed545c7cca33096af1f4975f7947439286f

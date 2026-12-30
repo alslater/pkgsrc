@@ -1,5 +1,0 @@
-@comment $NetBSD: PLIST,v 1.3 2016/03/10 07:40:23 wiz Exp $
-bin/xp
-bin/xpman
-lib/X11/app-defaults/Xp
-${IMAKE_MAN_DIR}/xp.1

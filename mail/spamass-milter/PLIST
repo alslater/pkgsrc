@@ -1,3 +1,0 @@
-@comment $NetBSD: PLIST,v 1.5 2014/03/11 14:05:05 jperkin Exp $
-man/man1/spamass-milter.1
-sbin/spamass-milter

@@ -1,6 +1,0 @@
-$NetBSD: distinfo,v 1.4 2016/11/18 12:41:35 tsutsui Exp $
-
-SHA1 (clutter-gtk-3.1.0.gem) = 4f490140c93762ced873d756e279498fd2276862
-RMD160 (clutter-gtk-3.1.0.gem) = 22c30db2e53c391ca6e1f4a3250b836bd35eba1f
-SHA512 (clutter-gtk-3.1.0.gem) = 94b326879b639ece8ba0e056acd968458682ec958d0b7eed93e7fe0e2b8b388d2cec6b26f5ab1853adb090544615c1c9603e2f941e731fef748a9d849f4de169
-Size (clutter-gtk-3.1.0.gem) = 21504 bytes

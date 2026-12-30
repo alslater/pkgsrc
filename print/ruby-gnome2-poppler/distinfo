@@ -1,6 +1,0 @@
-$NetBSD: distinfo,v 1.7 2016/11/18 12:41:35 tsutsui Exp $
-
-SHA1 (poppler-3.1.0.gem) = c89199bc578eb5d9aea24f43e6cb169a1004233d
-RMD160 (poppler-3.1.0.gem) = 60a9f01bc4796a995379526be927d811c2051c37
-SHA512 (poppler-3.1.0.gem) = 0ba2623f7efaa2f9d54c36ae73bf45214d5c309a8663866c260c00e0e34fcc0fd4707078c23f10ee02ca8103453731d541bf065a3d3eefba466d8b405c3ef6e2
-Size (poppler-3.1.0.gem) = 66048 bytes

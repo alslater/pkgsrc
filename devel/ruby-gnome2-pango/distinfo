@@ -1,6 +1,0 @@
-$NetBSD: distinfo,v 1.6 2016/11/18 12:41:34 tsutsui Exp $
-
-SHA1 (pango-3.1.0.gem) = 11236af8be7db4366581dbb3af5ca921a62c28fa
-RMD160 (pango-3.1.0.gem) = 9c7d9700c7694340ba90b531f00efb1799f832e1
-SHA512 (pango-3.1.0.gem) = f2273cbeb04859545b6d71dbb82c06bda42ff6d867fa808e7eaa91bc6f252bb742dcd5feab21fd249c59b1afe7d85bcb41b0bdfe45c5b2297c465407cb36050c
-Size (pango-3.1.0.gem) = 40960 bytes

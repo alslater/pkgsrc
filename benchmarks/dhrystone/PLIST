@@ -1,5 +1,0 @@
-@comment $NetBSD: PLIST,v 1.2 2009/06/14 17:33:11 joerg Exp $
-bin/dry2
-bin/dry2reg
-share/doc/dhrystone/clarify.doc
-share/doc/dhrystone/Rationale

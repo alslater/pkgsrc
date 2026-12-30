@@ -1,3 +1,0 @@
-@comment $NetBSD: PLIST,v 1.2 2009/06/14 18:19:01 joerg Exp $
-bin/skippy
-share/examples/skippy/skippyrc

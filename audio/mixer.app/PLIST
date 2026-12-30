@@ -1,3 +1,0 @@
-@comment $NetBSD: PLIST,v 1.2 2009/06/14 17:32:17 joerg Exp $
-bin/Mixer.app
-share/doc/Mixer.app/README

@@ -1,6 +1,0 @@
-$NetBSD: distinfo,v 1.14 2019/11/05 14:58:44 adam Exp $
-
-SHA1 (qtgraphicaleffects-everywhere-src-5.13.2.tar.xz) = 3b9eb85bf35c6221849f973d97fe02db25a19603
-RMD160 (qtgraphicaleffects-everywhere-src-5.13.2.tar.xz) = 5740edaf153498882157449602c74171937a58ab
-SHA512 (qtgraphicaleffects-everywhere-src-5.13.2.tar.xz) = 3cc44d345df2b6d8dc54fd7f94f5632acb39cc6be6966c791303a477c2d21e8650f50ae6c5e37803c6f81236b7607096dc9fdee847fbef115465370f7a0ace2a
-Size (qtgraphicaleffects-everywhere-src-5.13.2.tar.xz) = 14845928 bytes

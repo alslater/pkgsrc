@@ -1,6 +1,0 @@
-$NetBSD: distinfo,v 1.4 2016/11/18 12:41:36 tsutsui Exp $
-
-SHA1 (gtksourceview3-3.1.0.gem) = 5d7b57e8ec5d144dbe42c173e9c05a6833f3ece3
-RMD160 (gtksourceview3-3.1.0.gem) = f8218180b2f3766382ae748c32e86b2f7bee0093
-SHA512 (gtksourceview3-3.1.0.gem) = 8adc9f15c32d9cfe3d519322ee1104b2f83f433e04db3a211723171502b04d9b964358732fe4d7e801bcdea13eb34702fab2ce962a8c8a7cb869b1d2ffdfc0f7
-Size (gtksourceview3-3.1.0.gem) = 7680 bytes

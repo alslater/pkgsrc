@@ -1,6 +1,0 @@
-$NetBSD: distinfo,v 1.9.6.1 2017/03/03 15:21:28 bsiegert Exp $
-
-SHA1 (apache-tomcat-8.0.41.tar.gz) = 2950a1f23833d8b93a020c085cb243c0aa397ca2
-RMD160 (apache-tomcat-8.0.41.tar.gz) = 60232094cf2fd4487c7d290710571aa1833fd5ae
-SHA512 (apache-tomcat-8.0.41.tar.gz) = bb3d768331da792b156b2cd2aa5228499fbaf44c64a464a60d78fc715c16e13570cdfd70da7a75d930e3a9efc8fbbc317e25e927023891c632641c29000e13e0
-Size (apache-tomcat-8.0.41.tar.gz) = 9254743 bytes

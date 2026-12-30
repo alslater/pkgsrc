@@ -1,6 +1,0 @@
-$NetBSD: distinfo,v 1.10 2016/12/04 21:12:59 rodent Exp $
-
-SHA1 (tryton-4.2/trytond-4.2.0.tar.gz) = 0843e2f58ab71901554dcdb6a8a07237e48da36a
-RMD160 (tryton-4.2/trytond-4.2.0.tar.gz) = 285052dddda56ebc201aae489208a6cb86e859b1
-SHA512 (tryton-4.2/trytond-4.2.0.tar.gz) = ad04376465db907c5403ec52367f37fb65979389d90090393aea1b12224d55a402fd889f269cfaf1979eb31899c22a7057e2d5956b1b045c18e52e2946ec59e8
-Size (tryton-4.2/trytond-4.2.0.tar.gz) = 582865 bytes

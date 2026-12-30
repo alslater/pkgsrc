@@ -1,6 +1,0 @@
-$NetBSD: distinfo,v 1.5 2019/03/06 06:57:05 gutteridge Exp $
-
-SHA1 (mate-common-1.22.0.tar.xz) = 0ad47fd5215e42b3008732129dcc834511c2b012
-RMD160 (mate-common-1.22.0.tar.xz) = fac98ea8583d7bdf2219f5569f89f24d8645ada9
-SHA512 (mate-common-1.22.0.tar.xz) = 3887634081c126c6c23f560ca256ae83edbc5f77f0fc0128c2aaa2b5652672ec6f21ca29b0b44802b03c5dfd53bf0da860093ec73c46fba58f7be12a1db1d2a3
-Size (mate-common-1.22.0.tar.xz) = 73448 bytes

@@ -1,1 +1,0 @@
-bin/pygal_gen.py @PREFIX@/bin/pygal_gen@PYVERSSUFFIX@.py

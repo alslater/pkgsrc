@@ -1,7 +1,0 @@
-$NetBSD: distinfo,v 1.9 2016/06/16 04:06:19 markd Exp $
-
-SHA1 (texlive-20160523b-source.tar.xz) = bd0d58067b6eb269ef35992434646d5b08d504b4
-RMD160 (texlive-20160523b-source.tar.xz) = e0669c97a7d75f7a2391810ef95ef745ff318d11
-SHA512 (texlive-20160523b-source.tar.xz) = 915fa2f5e2099dd385ef81033db7aafdf09558c0c200fed0748a8a42fd61f69d3eaac9decea334e30981af739dd81061a9b1d6853c7f6d00285fe0be40e26c3e
-Size (texlive-20160523b-source.tar.xz) = 45941100 bytes
-SHA1 (patch-texk_ptexenc_Makefile.in) = 2d110e53d604c405140abf05646a79aecb393ede

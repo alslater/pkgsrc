@@ -1,1 +1,0 @@
-bin/restclient @PREFIX@/bin/restclient@RUBY_SUFFIX@

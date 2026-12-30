@@ -1,3 +1,0 @@
-This slapd overlay allows cloaking of selected attribute, for instance
-large binary ones. Client will get the cloaked attribute only on explicit
-request. This should save bandwidth.

@@ -1,2 +1,0 @@
-Template::Plugin::Clickable::Email converts any e-mail addresses found in
-the filtered text in to HTML mailto: links.

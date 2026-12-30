@@ -1,3 +1,0 @@
-@comment $NetBSD: PLIST,v 1.2 2009/06/14 18:09:24 joerg Exp $
-bin/corkscrew
-share/doc/corkscrew/README

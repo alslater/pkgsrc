@@ -1,3 +1,0 @@
-@comment $NetBSD: PLIST,v 1.7 2009/06/14 17:56:59 joerg Exp $
-bin/xemeraldia
-lib/X11/app-defaults/XEmeraldia

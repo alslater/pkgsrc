@@ -1,3 +1,0 @@
-@comment $NetBSD: PLIST.Linux,v 1.2 2011/10/16 23:45:45 sbd Exp $
-bin/fusermount
-bin/ulockmgr_server

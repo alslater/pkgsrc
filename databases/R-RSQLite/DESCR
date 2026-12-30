@@ -1,2 +1,0 @@
-This package embeds the SQLite database engine in R and provides
-an interface compliant with the DBI package.

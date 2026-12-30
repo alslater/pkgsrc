@@ -1,4 +1,0 @@
-A mixin for creating command line applications - gives an easy DSL for
-argument specification and processing.  Mixlib::CLI provides a
-class-based command line option parsing object, like the one used in
-Chef, Ohai and Relish.

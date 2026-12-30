@@ -1,6 +1,0 @@
-$NetBSD: distinfo,v 1.10 2019/02/13 22:03:46 wiz Exp $
-
-SHA1 (libcdr-0.1.5.tar.xz) = bfdba4ccab25354fed0fb77d3bd5353e252be3c5
-RMD160 (libcdr-0.1.5.tar.xz) = b05743baf081c65afed0801079e9336ef6e8af77
-SHA512 (libcdr-0.1.5.tar.xz) = e985389b0cbad65dbfa9f59d7f9dba55f1684f63e852f9acca9abb863cdaab17072e761b48dca690673360d643686b5e9bc9878530f0a3a8b5b98d917f892cf0
-Size (libcdr-0.1.5.tar.xz) = 612252 bytes

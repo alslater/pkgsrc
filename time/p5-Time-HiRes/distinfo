@@ -1,6 +1,0 @@
-$NetBSD: distinfo,v 1.28 2016/11/28 13:08:40 wiz Exp $
-
-SHA1 (Time-HiRes-1.9741.tar.gz) = 8861e84be105d0ad538af769d5b582372699496e
-RMD160 (Time-HiRes-1.9741.tar.gz) = 928c89a7fb55e23740498054d1aff5e30b424fb7
-SHA512 (Time-HiRes-1.9741.tar.gz) = 6e8bb0179cdec3ec26c36becfa5a2567029a321cd6ef9e126344a0f6d929fd5d1fb2ce319db4b03aa922ad2ef42006e15ef1438fff9393b3770a27e237b2d05b
-Size (Time-HiRes-1.9741.tar.gz) = 106448 bytes

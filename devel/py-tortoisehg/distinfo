@@ -1,6 +1,0 @@
-$NetBSD: distinfo,v 1.49 2021/05/20 09:32:37 wiz Exp $
-
-SHA1 (tortoisehg-5.9.2.tar.gz) = dd1895a086ba45306e375ff8f62ab7643d0da355
-RMD160 (tortoisehg-5.9.2.tar.gz) = 9ac9d75c2d422c444971a9c906b40582fd39e018
-SHA512 (tortoisehg-5.9.2.tar.gz) = f69070ff883cbc115c98f663a818969720b75b174ccce190243749241ff3c929451f9eb17eb3f70be475eb9e575662c789b39726b55bc08398dd7f7faf87623a
-Size (tortoisehg-5.9.2.tar.gz) = 8918803 bytes

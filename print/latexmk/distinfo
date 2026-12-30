@@ -1,6 +1,0 @@
-$NetBSD: distinfo,v 1.5 2016/10/31 16:19:03 wiz Exp $
-
-SHA1 (latexmk-448.zip) = 468b67d290814b00a262435f34290aa674015151
-RMD160 (latexmk-448.zip) = 352c99cab7009a7fda2a9a1396512082df7a86f5
-SHA512 (latexmk-448.zip) = cfa5c4a95a902baf1d4c56303500e5d54369b68abaa52e904a62bbeaeeb356bfe711ea040f0f02067a40e3fc88a12b46136a3a6d9708a34c177a4bae0bb6b986
-Size (latexmk-448.zip) = 452245 bytes

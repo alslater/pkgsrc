@@ -1,6 +1,0 @@
-$NetBSD: distinfo,v 1.4 2016/10/28 10:02:38 wiz Exp $
-
-SHA1 (openconnect-7.07.tar.gz) = 6ed96962b49a59ba94307d3383d729564777fa35
-RMD160 (openconnect-7.07.tar.gz) = c62e4e50a76fb6cb0797ad8b066d8bef4b738bb9
-SHA512 (openconnect-7.07.tar.gz) = fcce82419a058f5210f8b6167a10e52eb572c93cda3ec941bf11e5bfcf8395ce2f816cba4f5f9a02920eb023fe7dfbd8192d5664ce5bab29bf88506b67ec34e3
-Size (openconnect-7.07.tar.gz) = 1557283 bytes

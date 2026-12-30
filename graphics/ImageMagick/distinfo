@@ -1,6 +1,0 @@
-$NetBSD: distinfo,v 1.174 2017/10/30 14:54:37 fhajny Exp $
-
-SHA1 (ImageMagick-7.0.7-8.tar.xz) = fa50b581eb480330d382ac6b307212e25e74b81d
-RMD160 (ImageMagick-7.0.7-8.tar.xz) = 95b3c0c0229851764971959b864156c9ae9363c8
-SHA512 (ImageMagick-7.0.7-8.tar.xz) = 0852df3bc996032a713ce6dc274cc36c3818c1c8304223de391e58bce8230aa12ac9778b4b28278c0ab4e42f2a7b4094052a5e4e6e4208329848948237fb41d2
-Size (ImageMagick-7.0.7-8.tar.xz) = 8797060 bytes

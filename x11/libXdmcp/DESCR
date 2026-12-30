@@ -1,3 +1,0 @@
-libXdmcp is the X Display Manager Control Protocol library, used
-by both X servers and display managers to handle both ends of the
-XDMCP connection.

@@ -1,3 +1,0 @@
-@comment $NetBSD: PLIST,v 1.1 2013/06/10 12:27:05 ryoon Exp $
-bin/xeukleides
-man/man1/xeukleides.1

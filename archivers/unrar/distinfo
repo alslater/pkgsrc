@@ -1,6 +1,0 @@
-$NetBSD: distinfo,v 1.60 2016/11/01 14:00:55 adam Exp $
-
-SHA1 (unrarsrc-5.4.5.tar.gz) = 1590aec535792def68710dad7b73d5522e50c971
-RMD160 (unrarsrc-5.4.5.tar.gz) = 12c656816ca43d6c61c8afea2d561539bd1eda63
-SHA512 (unrarsrc-5.4.5.tar.gz) = ba2abf11638b5ee026cb9e0c3576c94376a01ab3c5411b9bd0e8116d64879c81e76df16f98d850f0f0f5387dda046f38be64ddfb4fe57431cc4d97066d6e3c2f
-Size (unrarsrc-5.4.5.tar.gz) = 226320 bytes

@@ -1,6 +1,0 @@
-$NetBSD: distinfo,v 1.14 2019/11/05 14:58:44 adam Exp $
-
-SHA1 (qtimageformats-everywhere-src-5.13.2.tar.xz) = b287e23ee6fa83fcb06c2934f3bf365fb1132ffd
-RMD160 (qtimageformats-everywhere-src-5.13.2.tar.xz) = b9118a89a786418f8227981674a3d1ce80b62713
-SHA512 (qtimageformats-everywhere-src-5.13.2.tar.xz) = e76d7efaeab81c4eaf0f41dad150ae6b36ef2246993d344e4611ed865d62a8ac93cca5f62a2c94a97bf16333344490b5a51ca8de1c7eeb460c9ae321f759f4e6
-Size (qtimageformats-everywhere-src-5.13.2.tar.xz) = 1803796 bytes

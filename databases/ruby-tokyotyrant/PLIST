@@ -1,3 +1,0 @@
-@comment $NetBSD: PLIST,v 1.1.1.1 2008/10/26 11:43:50 obache Exp $
-bin/tcrtest.rb
-${RUBY_VENDORLIB}/tokyotyrant.rb

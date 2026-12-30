@@ -1,3 +1,0 @@
-@comment $NetBSD: PLIST,v 1.4 2009/06/14 18:16:00 joerg Exp $
-sbin/855resolution
-share/doc/855resolution/README.txt
