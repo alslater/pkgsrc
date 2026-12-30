@@ -17,6 +17,7 @@ SUBDIR+=	libsodium
 SUBDIR+=	libssh2
 SUBDIR+=	libtasn1
 SUBDIR+=	mozilla-rootcerts
+SUBDIR+=	netpgpverify
 SUBDIR+=	nettle
 SUBDIR+=	openpam
 SUBDIR+=	openssl
