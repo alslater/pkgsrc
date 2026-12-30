@@ -1,3 +1,5 @@
+// $NetBSD$
+
 package pkglint
 
 import (
